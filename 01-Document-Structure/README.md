@@ -1,7 +1,7 @@
 # Phase 01 — HTML Document Structure
 
-- **Level:** Beginner
-- **Category:** HTML Fundamentals
+> **Level:** Beginner  
+> **Category:** HTML Fundamentals
 
 ## Overview
 
@@ -13,11 +13,11 @@ After completing this phase, you will understand:
 
 - What is `<!DOCTYPE html>`?
 - What is the `<html>` element?
-- Difference between `<head>` and `<body>`.
-- Purpose of the `<meta>` tag.
-- Character encoding and UTF-8.
-- Viewport meta tag.
-- HTML document title.
+- The difference between `<head>` and `<body>`.
+- The purpose of the `<meta>` tag.
+- Character encoding and `UTF-8`.
+- The viewport meta tag.
+- HTML document title (`<title>`).
 - How to add a favicon.
 - How to connect external CSS.
 - How to connect external JavaScript.
@@ -39,16 +39,14 @@ After completing this phase, you will understand:
 
 ## Basic HTML5 Boilerplate
 
-Every HTML project should start with a proper document structure.
+Every HTML project should start with a proper document structure:
 
 ```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>My First Website</title>
 </head>
 <body>
@@ -98,5 +96,7 @@ Every HTML project should start with a proper document structure.
 - [ ] I can connect external CSS.
 - [ ] I can connect external JavaScript.
 - [ ] I understand the `defer` attribute.
+
+---
 
 **Next Phase:** Text Formatting & Content.
