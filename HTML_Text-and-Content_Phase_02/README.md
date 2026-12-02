@@ -1,121 +1,119 @@
-# Phase 01 — HTML Document Structure
+# Phase 02 — Text Formatting & Content
 
 > **Level:** Beginner  
-> **Category:** HTML Fundamentals  
-> **Goal:** Understand how every valid, accessible, and responsive HTML webpage is structured.
-
----
+> **Category:** HTML Text Elements
 
 ## Overview
 
-HTML Document Structure is one of the most important concepts in web development. Every HTML webpage follows a specific document structure. Understanding this structure helps developers create valid, accessible, and responsive webpages.
-
----
-
-## Folder Contents & Table of Contents
-
-| # | Topic | Focus Area |
-| :- | :--- | :--- |
-| 01 | **DOCTYPE Declaration** | Standards mode vs. quirks mode (`<!DOCTYPE html>`) |
-| 02 | **HTML Element** | Document root element & `lang` attribute |
-| 03 | **Head Element** | Metadata, stylesheets, and external resources |
-| 04 | **Body Element** | Main visible webpage content |
-| 05 | **Meta Tag** | Description, author, theme color, and document metadata |
-| 06 | **Title Tag** | Browser tab title vs. `<h1>` heading |
-| 07 | **Character Encoding** | `UTF-8` support for English, Bangla, and international text |
-| 08 | **Viewport Meta Tag** | Mobile screen scaling (`width=device-width, initial-scale=1.0`) |
-| 09 | **Favicon** | Adding `.ico`, `.png`, and `.svg` browser tab icons |
-| 10 | **Linking CSS** | Inline, internal, and external stylesheets (`<link>`) |
-| 11 | **Linking JavaScript** | `<script>` placement, `defer`, and `async` behavior |
-
-*(নোট: আপনার ফোল্ডারে থাকা `.md` ফাইলগুলোর নাম অনুযায়ী ওপরের টপিকগুলোতে লিংক যুক্ত করে নিতে পারেন, যেমন: `[DOCTYPE Declaration](./01-doctype.md)`।)*
-
----
+HTML provides different elements to structure, format, and give meaning to text content. In this phase, you will learn how to create headings, paragraphs, quotations, highlighted text, code snippets, and other text-based content.
 
 ## Learning Objectives
 
 After completing this phase, you will understand:
 
-- What `<!DOCTYPE html>` is and why it matters.
-- What the `<html>` root element does.
-- The difference between `<head>` and `<body>`.
-- The purpose of the `<meta>` tag.
-- Character encoding and `UTF-8`.
-- How the viewport meta tag supports responsive layouts.
-- How to define an HTML document title (`<title>`).
-- How to add a favicon.
-- How to connect external CSS.
-- How to connect external JavaScript.
-- How the `defer` attribute works.
+- Heading elements
+- Paragraphs
+- Line breaks
+- Horizontal rules
+- Bold vs strong
+- Italic vs emphasis
+- Highlighted text
+- Small text
+- Subscript and superscript
+- Deleted and inserted text
+- Quotations
+- Abbreviations
+- Address information
+- Code formatting
+- HTML entities
 
----
+## Table of Contents
 
-## Basic HTML5 Boilerplate
+1. Heading Tags
+2. Paragraph Tag
+3. Line Break
+4. Horizontal Rule
+5. Bold and Strong
+6. Italic and Emphasis
+7. Mark and Highlight
+8. Small Text
+9. Subscript and Superscript
+10. Deleted and Inserted Text
+11. Quotation Tags
+12. Abbreviation
+13. Address Tag
+14. Code Formatting
+15. HTML Entities
 
-Every HTML project should start with a proper document structure:
+## Important Tags
 
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
-</head>
-<body>
-
-    <h1>Hello World!</h1>
-
-</body>
-</html>
-```
-
----
-
-## Important Concepts
-
-| Element / Declaration | Purpose |
+| Tag | Purpose |
 | :--- | :--- |
-| `<!DOCTYPE html>` | Declares HTML document type |
-| `<html>` | Root element of the document |
-| `lang` | Defines the primary document language |
-| `<head>` | Contains metadata and resource links |
-| `<body>` | Contains visible webpage content |
-| `<meta>` | Provides document metadata |
-| `<title>` | Defines the document title shown in browser tabs |
-| `<link>` | Connects external resources (CSS, favicon) |
-| `<script>` | Embeds or connects JavaScript |
-| `defer` | Defers script execution until HTML parsing is complete |
+| `<h1>`–`<h6>` | Headings |
+| `<p>` | Paragraph |
+| `<br>` | Line break |
+| `<hr>` | Thematic break |
+| `<b>` | Draw attention stylistically |
+| `<strong>` | Strong importance |
+| `<i>` | Text in an alternate voice or mood |
+| `<em>` | Emphasis |
+| `<mark>` | Highlight |
+| `<small>` | Side comments or small print |
+| `<sub>` | Subscript |
+| `<sup>` | Superscript |
+| `<del>` | Deleted text |
+| `<ins>` | Inserted text |
+| `<blockquote>` | Block quotation |
+| `<q>` | Inline quotation |
+| `<abbr>` | Abbreviation |
+| `<address>` | Contact information |
+| `<code>` | Code fragment |
+| `<pre>` | Preformatted text |
 
----
+## Practice Projects
 
-## Practice Tasks
+### Project 01 — Blog Article
+Create a blog article using:
+- Main heading
+- Subheadings
+- Paragraphs
+- Strong text
+- Emphasized text
+- Quotations
+- Links
 
-1. Create a basic HTML5 document.
-2. Change the document language to Bangla (`lang="bn"`).
-3. Add your own webpage title.
-4. Add UTF-8 character encoding (`<meta charset="UTF-8">`).
-5. Add the viewport meta tag (`<meta name="viewport" content="width=device-width, initial-scale=1.0">`).
-6. Create a favicon for your webpage.
-7. Connect an external CSS file.
-8. Connect an external JavaScript file.
-9. Experiment with JavaScript with and without `defer`.
+### Project 02 — Educational Article
+Create an educational article about HTML, CSS, or JavaScript. Use:
+- Headings
+- Paragraphs
+- Mathematical expressions
+- Code examples
+- Highlighted important terms
 
----
+### Project 03 — CV Content Structure
+Create an HTML CV containing:
+- Personal information
+- Career objective
+- Education
+- Skills
+- Projects
+- Experience
+- Contact information
 
 ## Completion Checklist
 
-- [ ] I understand `<!DOCTYPE html>`.
-- [ ] I understand the `<html>` root element.
-- [ ] I understand `<head>` and `<body>`.
-- [ ] I understand `<meta>` tags.
-- [ ] I understand `UTF-8`.
-- [ ] I understand viewport.
-- [ ] I can create a favicon.
-- [ ] I can connect external CSS.
-- [ ] I can connect external JavaScript.
-- [ ] I understand the `defer` attribute.
+- [ ] I can use all six heading levels.
+- [ ] I can create paragraphs.
+- [ ] I understand `<br>` and `<hr>`.
+- [ ] I understand `<b>` vs `<strong>`.
+- [ ] I understand `<i>` vs `<em>`.
+- [ ] I can highlight text.
+- [ ] I can use subscript and superscript.
+- [ ] I can write quotations.
+- [ ] I can format code.
+- [ ] I understand HTML entities.
+- [ ] I completed the practice projects.
 
 ---
 
-**Next Phase:** Text Formatting & Content.
+**Next Phase:** Links, Navigation & Lists.
