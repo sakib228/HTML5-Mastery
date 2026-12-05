@@ -1,10 +1,73 @@
-# HTML Links & Navigation - Phase 03
+# Phase 03 — Links & Navigation
 
-এই ফোল্ডারে HTML হাইপারলিংক, নেভিগেশন মেনু এবং রিলেটিভ ও অ্যাবসোলিউট URL পাথ নিয়ে আলোচনা করা হয়েছে।
+**Level:** Beginner  
+**Category:** HTML5 Mastery  
+**Phase:** 03
 
-## যা যা শিখবেন (Topics Covered)
-- Anchor Tag (`<a>`) ও `href` অ্যাট্রিবিউট
-- Target ও Rel অ্যাট্রিবিউট (`target="_blank"`, `rel="noopener noreferrer"`)
-- Relative URL বনাম Absolute URL
-- Page Bookmarking (ID দিয়ে একই পেজে স্ক্রল করা) ও Email/Phone লিংক (`mailto:`, `tel:`)
-- Semantic Navigation (`<nav>`) স্ট্রাকচার
+## 📚 Overview
+
+HTML Links and Navigation are essential parts of website development.
+
+Links allow users to navigate between webpages, websites, sections, email applications, and phone applications.
+
+In this phase, we will learn how to create hyperlinks, navigate between pages, link external websites, and build user-friendly navigation systems.
+
+## 🎯 Learning Objectives
+
+After completing this phase, you will be able to:
+
+- Understand HTML hyperlinks.
+- Use the anchor (`<a>`) element.
+- Understand the `href` attribute.
+- Differentiate absolute and relative URLs.
+- Create internal and external links.
+- Create email and phone links.
+- Understand the `target` attribute.
+- Create downloadable links.
+- Navigate between multiple webpages.
+- Create bookmark links within a page.
+
+## 📑 Table of Contents
+
+1. [Anchor Tag](./01-Anchor-Tag.md)
+2. [Href Attribute](./02-Href-Attribute.md)
+3. [Absolute vs Relative URL](./03-Absolute-vs-Relative-URL.md)
+4. [Internal Links](./04-Internal-Links.md)
+5. [External Links](./05-External-Links.md)
+6. [Email Links](./06-Email-Links.md)
+7. [Phone Links](./07-Phone-Links.md)
+8. [Target Attribute](./08-Target-Attribute.md)
+9. [Download Attribute](./09-Download-Attribute.md)
+10. [Page Navigation](./10-Page-Navigation.md)
+11. [Bookmark Links](./11-Bookmark-Links.md)
+
+## 🛠️ Practice Projects
+
+- Personal Navigation Menu
+- Multi-page Personal Website
+- Educational Website Navigation
+- Portfolio Navigation System
+
+## ✅ Phase Completion Checklist
+
+- [ ] Understand Anchor Tag
+- [ ] Understand Href Attribute
+- [ ] Learn Absolute and Relative URLs
+- [ ] Create Internal Links
+- [ ] Create External Links
+- [ ] Create Email Links
+- [ ] Create Phone Links
+- [ ] Understand Target Attribute
+- [ ] Create Downloadable Links
+- [ ] Build Multi-page Navigation
+- [ ] Create Bookmark Links
+
+---
+
+**Previous Phase:** [Phase 02 — Text & Content](../02-Text-and-Content/)
+
+**Next Phase:** [Phase 04 — Lists](../04-Lists/)
+
+---
+
+**HTML5 Mastery | Learn • Practice • Build**
