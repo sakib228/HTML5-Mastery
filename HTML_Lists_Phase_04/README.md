@@ -1,5 +1,5 @@
 # Phase 04 — HTML Lists
-
+![HTML Table Semantic Structure](./assets/html-table-structure.png)
 > **Level:** Beginner to Intermediate  
 > **Category:** HTML5 Mastery  
 > **Phase:** 04  
