@@ -450,3 +450,92 @@ Use `<ol>` when sequence matters and `<ul>` when it does not.
 Choose list elements based on the meaning and relationship of the content, not just appearance.
 
 ---
+## 11. Interview Questions
+
+### Basic Questions
+
+**Q1. What is an HTML List?**  
+**Answer:** An HTML List is used to group related items in a structured format.
+
+**Q2. How many types of lists are available in HTML?**  
+**Answer:** There are three main types:
+- Unordered List
+- Ordered List
+- Description List
+
+**Q3. What is the difference between `<ul>` and `<ol>`?**  
+**Answer:** `<ul>` displays bullet points, while `<ol>` displays items in a specific sequence.
+
+**Q4. What is the purpose of `<li>`?**  
+**Answer:** The `<li>` tag defines an individual list item.
+
+**Q5. What is a Description List?**  
+**Answer:** A Description List displays terms and their descriptions using `<dl>`, `<dt>`, and `<dd>`.
+
+### Intermediate Questions
+
+**Q6. What is a Nested List?**  
+**Answer:** A list placed inside another list is called a Nested List.
+
+**Q7. What is the purpose of the `start` attribute?**  
+**Answer:** It defines the starting number of an ordered list.
+
+**Q8. What does the `reversed` attribute do?**  
+**Answer:** It reverses the numbering of an ordered list.
+
+**Q9. Can we put an `<ol>` inside a `<ul>`?**  
+**Answer:** Yes. HTML supports nested lists of different types.
+
+**Q10. How can we remove bullets from an unordered list?**  
+**Answer:** Using CSS:
+```css
+ul {
+    list-style: none;
+}
+```
+
+---
+
+## 12. Practice Problems
+
+### Beginner Level
+1. Create an unordered list containing five programming languages.
+2. Create an ordered list showing five steps to become a web developer.
+3. Create a description list explaining HTML, CSS, and JavaScript.
+
+### Intermediate Level
+4. Create a nested list for Frontend and Backend technologies.
+5. Create an ordered list starting from number `10`.
+6. Create an ordered list using uppercase Roman numerals (`type="I"`).
+7. Create an ordered list with `reversed` numbering.
+
+### Advanced Level
+8. Create a university course structure using nested lists.
+9. Create a restaurant menu with categories and subcategories.
+10. Create a navigation menu using an unordered list and anchor tags.
+
+---
+
+## 13. Final Practice Project
+
+### Project: Personal Learning Roadmap
+Create a complete HTML page containing:
+1. A heading named `"My Learning Roadmap"`.
+2. An unordered list of programming skills.
+3. An ordered list of learning steps.
+4. A nested list of frontend and backend technologies.
+5. A description list explaining HTML, CSS, and JavaScript.
+
+### Learning Outcomes
+After completing this phase, you should understand:
+- How HTML lists work.
+- Differences between `<ul>`, `<ol>`, and `<dl>`.
+- How to create nested lists.
+- How to use ordered-list attributes.
+- How to customize lists using CSS.
+- How lists are used in real-world websites.
+
+---
+
+**Phase 04 Completed — HTML Lists**  
+*Keep Practicing. Keep Building. Keep Learning.*
