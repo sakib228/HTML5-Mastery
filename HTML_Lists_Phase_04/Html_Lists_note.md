@@ -106,6 +106,103 @@ My Skills
 - JavaScript
 - React
 ```
+## 4. Ordered List
+
+### What is an Ordered List?
+An Ordered List displays items in a specific sequence, usually with numbers or letters.
+
+### Why do we use it?
+- Display step-by-step instructions
+- Show rankings
+- Create numbered tutorials
+- Present ordered information
+
+### Syntax
+```html
+<ol>
+    <li>First Item</li>
+    <li>Second Item</li>
+    <li>Third Item</li>
+</ol>
+```
+
+### Example
+```html
+<h2>How to Become a Web Developer</h2>
+
+<ol>
+    <li>Learn HTML</li>
+    <li>Learn CSS</li>
+    <li>Learn JavaScript</li>
+    <li>Learn React</li>
+</ol>
+```
+
+### Expected Output
+```text
+1. Learn HTML
+2. Learn CSS
+3. Learn JavaScript
+4. Learn React
+```
+
+### Ordered List Attributes
+
+#### 1. `type` Attribute
+Changes the numbering style.
+
+```html
+<ol type="1">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+<ol type="A">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+<ol type="a">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+<ol type="I">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+
+<ol type="i">
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+```
+
+| Type | Output Style |
+| :--- | :--- |
+| `1` | `1, 2, 3` |
+| `A` | `A, B, C` |
+| `a` | `a, b, c` |
+| `I` | `I, II, III` |
+| `i` | `i, ii, iii` |
+
+#### 2. `start` Attribute
+Defines the starting number.
+
+```html
+<ol start="5">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ol>
+```
+
+**Output:**
+```text
+5. HTML
+6. CSS
+7. JavaScript
+```
 
 ### Important Tags
 - `<ul>`: Defines an unordered list.
