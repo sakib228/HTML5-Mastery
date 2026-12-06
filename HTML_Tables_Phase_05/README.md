@@ -1,5 +1,5 @@
 # Phase 05 — HTML Tables
-
+![HTML Tables Overview](./assets/html-tables.jpg)
 > **Level:** Beginner to Intermediate  
 > **Category:** HTML5 Mastery  
 > **Phase:** 05  
