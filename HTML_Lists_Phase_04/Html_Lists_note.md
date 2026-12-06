@@ -209,3 +209,110 @@ Defines the starting number.
 - `<li>`: Defines a list item.
 
 ---
+#### 3. `reversed` Attribute
+Displays list numbering in reverse order.
+
+```html
+<ol reversed>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ol>
+```
+
+**Output:**
+```text
+3. HTML
+2. CSS
+1. JavaScript
+```
+
+---
+
+## 5. Description List
+
+### What is a Description List?
+A Description List is used to display terms and their descriptions.
+
+### Why do we use it?
+- Display glossary terms
+- Explain technical concepts
+- Show product specifications
+- Display question-and-answer style information
+
+### Important Tags
+
+| Tag | Meaning |
+| :--- | :--- |
+| `<dl>` | Description List |
+| `<dt>` | Description Term |
+| `<dd>` | Description Details |
+
+### Syntax & Example
+```html
+<dl>
+    <dt>HTML</dt>
+    <dd>HTML is used to structure web pages.</dd>
+
+    <dt>CSS</dt>
+    <dd>CSS is used to style web pages.</dd>
+</dl>
+```
+
+### Expected Output
+```text
+HTML
+    HTML is used to structure web pages.
+CSS
+    CSS is used to style web pages.
+```
+
+---
+
+## 6. Nested Lists
+
+### What is a Nested List?
+A Nested List is a list placed inside another list.
+
+### Why do we use it?
+- Create hierarchical menus
+- Organize course modules
+- Display categories and subcategories
+- Represent parent-child relationships
+
+### Example
+```html
+<h2>Web Development Roadmap</h2>
+
+<ul>
+    <li>Frontend Development
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </li>
+
+    <li>Backend Development
+        <ul>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>MongoDB</li>
+        </ul>
+    </li>
+</ul>
+```
+
+### Expected Output
+```text
+- Frontend Development
+  - HTML
+  - CSS
+  - JavaScript
+- Backend Development
+  - Node.js
+  - Express.js
+  - MongoDB
+```
+
+--
