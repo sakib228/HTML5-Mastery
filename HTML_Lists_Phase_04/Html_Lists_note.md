@@ -1,5 +1,5 @@
 # Phase 04 — HTML Lists
-
+![HTML Lists Types](./assets/html-lists-types.jpg)
 - **Level:** Beginner to Intermediate
 - **Technology:** HTML5
 - **Phase:** 04
