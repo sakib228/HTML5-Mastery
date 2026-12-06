@@ -316,3 +316,137 @@ A Nested List is a list placed inside another list.
 ```
 
 --
+## 7. List Attributes
+
+Some useful attributes for HTML lists:
+
+| Attribute | Used With | Purpose |
+| :--- | :--- | :--- |
+| `type` | `<ol>` | Changes numbering style |
+| `start` | `<ol>` | Defines starting number |
+| `reversed` | `<ol>` | Reverses numbering |
+| `value` | `<li>` | Changes the number of an ordered-list item |
+
+### Example: `value` Attribute
+```html
+<ol>
+    <li>HTML</li>
+    <li value="10">CSS</li>
+    <li>JavaScript</li>
+</ol>
+```
+
+**Expected Output:**
+```text
+1. HTML
+10. CSS
+11. JavaScript
+```
+
+---
+
+## 8. Customizing Lists with CSS
+
+HTML creates the list structure. CSS controls its appearance.
+
+### Example: `list-style-type`
+```html
+<style>
+    .skills {
+        list-style-type: square;
+    }
+</style>
+
+<ul class="skills">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ul>
+```
+
+### Common CSS List Properties
+
+| Property | Purpose |
+| :--- | :--- |
+| `list-style-type` | Changes bullet or numbering style |
+| `list-style-position` | Controls marker position |
+| `list-style-image` | Uses an image as the marker |
+| `list-style` | Shorthand property |
+
+### Example: Remove Bullets
+```html
+<style>
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+</style>
+
+<ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+</ul>
+```
+
+---
+
+## 9. Real-Life Use Cases
+
+| Use Case | List Type |
+| :--- | :--- |
+| Shopping List | Unordered List |
+| Step-by-step Tutorial | Ordered List |
+| Website Navigation | Usually Unordered List |
+| Course Roadmap | Nested List |
+| Technical Glossary | Description List |
+| Product Categories | Nested List |
+
+---
+
+## 10. Common Mistakes
+
+### Mistake 1: Forgetting the `<li>` Tag
+❌ Incorrect:
+```html
+<ul>
+    HTML
+    CSS
+</ul>
+```
+✅ Correct:
+```html
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+</ul>
+```
+
+### Mistake 2: Using the Wrong List Type
+Use `<ol>` when sequence matters and `<ul>` when it does not.
+
+### Mistake 3: Incorrect Nested List Structure
+❌ Incorrect:
+```html
+<ul>
+    <li>Frontend</li>
+    <ul>
+        <li>HTML</li>
+    </ul>
+</ul>
+```
+✅ Correct:
+```html
+<ul>
+    <li>Frontend
+        <ul>
+            <li>HTML</li>
+        </ul>
+    </li>
+</ul>
+```
+
+### Mistake 4: Using Lists Only for Visual Indentation
+Choose list elements based on the meaning and relationship of the content, not just appearance.
+
+---
