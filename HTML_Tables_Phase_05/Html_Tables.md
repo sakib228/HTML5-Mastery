@@ -137,3 +137,131 @@ The `<td>` element defines a normal data cell.
 > **Note:** The example above demonstrates the data layout. A real table should also have appropriate header cells (`<th>`).
 
 ---
+## 4. Table Headers
+
+### What is `<th>`?
+The `<th>` tag defines a header cell in a table. By default, browsers usually display header cells in **bold** and center-aligned text.
+
+### Example
+```html
+<table border="1">
+    <tr>
+        <th>Student Name</th>
+        <th>Department</th>
+        <th>CGPA</th>
+    </tr>
+
+    <tr>
+        <td>Sakib</td>
+        <td>CSE</td>
+        <td>3.80</td>
+    </tr>
+
+    <tr>
+        <td>Rahim</td>
+        <td>EEE</td>
+        <td>3.65</td>
+    </tr>
+</table>
+```
+
+### Difference Between `<th>` and `<td>`
+
+| `<th>` | `<td>` |
+| :--- | :--- |
+| Defines a header cell | Defines a data cell |
+| Represents heading information | Represents normal information |
+| Usually bold by default | Usually normal text |
+| Provides header semantics | Provides data semantics |
+
+---
+
+## 5. Table Caption
+
+### What is `<caption>`?
+The `<caption>` tag defines a title or description for a table.
+
+### Why do we use it?
+- Give a table a meaningful title.
+- Help users understand the table's purpose.
+- Improve accessibility and context.
+
+### Example
+```html
+<table border="1">
+    <caption>Student Information</caption>
+
+    <tr>
+        <th>Name</th>
+        <th>Department</th>
+    </tr>
+
+    <tr>
+        <td>Sakib</td>
+        <td>CSE</td>
+    </tr>
+</table>
+```
+
+**Expected Caption:** `Student Information`
+
+---
+
+## 6. Table Sections
+
+HTML provides three semantic table sections:
+- `<thead>`: Groups the header rows.
+- `<tbody>`: Groups the main data rows.
+- `<tfoot>`: Groups footer or summary rows.
+
+### Example
+```html
+<table border="1">
+    <caption>Student Result</caption>
+
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>HTML</td>
+            <td>85</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+            <td>90</td>
+        </tr>
+
+        <tr>
+            <td>JavaScript</td>
+            <td>95</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <th>Total</th>
+            <td>270</td>
+        </tr>
+    </tfoot>
+</table>
+```
+
+### Expected Output
+
+| Subject | Marks |
+| :--- | :--- |
+| HTML | 85 |
+| CSS | 90 |
+| JavaScript | 95 |
+| **Total** | **270** |
+
+### Why do we use these sections?
+They make the table structure more meaningful and easier to maintain.
+
+---
