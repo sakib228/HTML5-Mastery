@@ -265,3 +265,110 @@ HTML provides three semantic table sections:
 They make the table structure more meaningful and easier to maintain.
 
 ---
+## 7. Colspan Attribute
+
+### What is Colspan?
+The `colspan` attribute allows a table cell to span across multiple columns.
+
+### সহজ বাংলা Explanation
+একটি cell-কে একাধিক Column জুড়ে দেখানোর জন্য `colspan` ব্যবহার করা হয়।
+
+### Example
+```html
+<table border="1">
+    <tr>
+        <th colspan="3">Student Information</th>
+    </tr>
+
+    <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>CGPA</th>
+    </tr>
+
+    <tr>
+        <td>Sakib</td>
+        <td>CSE</td>
+        <td>3.80</td>
+    </tr>
+</table>
+```
+
+### Explanation
+```html
+<th colspan="3">Student Information</th>
+```
+The header cell occupies three columns.
+
+---
+
+## 8. Rowspan Attribute
+
+### What is Rowspan?
+The `rowspan` attribute allows a table cell to span across multiple rows.
+
+### সহজ বাংলা Explanation
+একটি cell-কে একাধিক Row জুড়ে দেখানোর জন্য `rowspan` ব্যবহার করা হয়।
+
+### Example
+```html
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Subject</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2">Sakib</td>
+        <td>HTML</td>
+    </tr>
+
+    <tr>
+        <td>CSS</td>
+    </tr>
+</table>
+```
+
+### Explanation
+```html
+<td rowspan="2">Sakib</td>
+```
+The cell containing `Sakib` occupies two rows.
+
+---
+
+## 9. Combining Colspan and Rowspan
+
+We can use both attributes in the same table to create complex layouts.
+
+### Example
+```html
+<table border="1">
+    <tr>
+        <th colspan="3">University Result</th>
+    </tr>
+
+    <tr>
+        <th>Student</th>
+        <th>Subject</th>
+        <th>Marks</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2">Sakib</td>
+        <td>HTML</td>
+        <td>85</td>
+    </tr>
+
+    <tr>
+        <td>CSS</td>
+        <td>90</td>
+    </tr>
+</table>
+```
+
+### Important
+- `colspan` controls horizontal cell spanning.
+- `rowspan` controls vertical cell spanning.
+
+---
