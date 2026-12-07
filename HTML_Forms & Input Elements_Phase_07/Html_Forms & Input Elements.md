@@ -216,3 +216,225 @@ Example URL after submission:
 > **Important:** The HTTP method alone does not provide security. Use HTTPS and server-side validation.
 
 ---
+## 4. Input Element
+
+### English Explanation
+The `<input>` element creates an interactive field that allows users to enter or select data. It is a **void element** and does not need a closing tag. The `type` attribute determines what kind of input field is displayed.
+
+### সহজ বাংলা Explanation
+`<input>` হলো HTML form-এর সবচেয়ে গুরুত্বপূর্ণ element-গুলোর একটি। এর মাধ্যমে user text, email, password, number, date, file ইত্যাদি দিতে পারে।
+
+### Syntax
+```html
+<input type="text" name="username">
+```
+
+### Code Example
+```html
+<form>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username">
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password">
+
+</form>
+```
+
+### Important Attributes
+
+| Attribute | Purpose |
+| :--- | :--- |
+| `type` | Defines input type |
+| `id` | Provides a unique identifier |
+| `name` | Defines submitted field name |
+| `value` | Defines the current/default value |
+| `placeholder` | Displays a short hint |
+| `required` | Makes the field mandatory |
+
+### Real-life Use Cases
+- Login fields
+- Registration forms
+- Search inputs
+- Contact forms
+
+---
+
+## 5. Input Types
+
+### English Explanation
+The `type` attribute defines the behavior and appearance of an `<input>` element. HTML supports many input types.
+
+### সহজ বাংলা Explanation
+`type` attribute পরিবর্তন করলে input field-এর কাজও পরিবর্তন হয়। যেমন:
+- `text` সাধারণ text নেওয়ার জন্য।
+- `email` email নেওয়ার জন্য।
+- `password` password input-এর জন্য।
+- `number` numeric input-এর জন্য।
+- `date` date select করার জন্য।
+
+### Common Input Types
+
+1. **Text**
+```html
+<input type="text" name="username">
+```
+Used for general text.
+
+2. **Password**
+```html
+<input type="password" name="password">
+```
+Used for password input. Characters are visually masked by default.
+
+3. **Email**
+```html
+<input type="email" name="email">
+```
+Used for email addresses. It provides basic browser validation.
+
+4. **Number**
+```html
+<input type="number" name="age" min="1" max="100">
+```
+Used for numeric values.
+
+5. **Tel**
+```html
+<input type="tel" name="phone">
+```
+Used for telephone numbers. It does not automatically validate a particular phone-number format.
+
+6. **URL**
+```html
+<input type="url" name="website">
+```
+Used for website URLs.
+
+7. **Date**
+```html
+<input type="date" name="birthday">
+```
+Used to select a date.
+
+8. **Time**
+```html
+<input type="time" name="meeting-time">
+```
+Used to select a time.
+
+9. **Datetime-local**
+```html
+<input type="datetime-local" name="meeting">
+```
+Used to select a local date and time without a timezone.
+
+10. **Month**
+```html
+<input type="month" name="birth-month">
+```
+Used to select a month and year.
+
+11. **Week**
+```html
+<input type="week" name="week">
+```
+Used to select a week and year.
+
+12. **Checkbox**
+```html
+<input type="checkbox" name="agree" value="yes">
+```
+Used for independent yes/no or multiple selections.
+
+13. **Radio**
+```html
+<input type="radio" name="gender" value="male">
+```
+Used to select one option from a group.
+
+14. **File**
+```html
+<input type="file" name="document">
+```
+Used to select files.
+
+15. **Range**
+```html
+<input type="range" name="volume" min="0" max="100">
+```
+Used to select a value from a range.
+
+16. **Color**
+```html
+<input type="color" name="favorite-color">
+```
+Used to select a color.
+
+17. **Search**
+```html
+<input type="search" name="search">
+```
+Used for search queries.
+
+18. **Hidden**
+```html
+<input type="hidden" name="user-id" value="101">
+```
+Used to submit a value that is not displayed as a normal input field.
+
+> **Important:** Hidden inputs are not secure. Users can inspect and modify them.
+
+19. **Submit**
+```html
+<input type="submit" value="Submit Form">
+```
+Used to submit a form.
+
+20. **Reset**
+```html
+<input type="reset" value="Reset Form">
+```
+Used to reset form controls to their initial values.
+
+21. **Button**
+```html
+<input type="button" value="Click Me">
+```
+Creates a button without a built-in submit action.
+
+### Input Types Summary
+
+| Type | Purpose |
+| :--- | :--- |
+| `text` | General text |
+| `password` | Password |
+| `email` | Email address |
+| `number` | Number |
+| `tel` | Phone number |
+| `url` | Website URL |
+| `date` | Date |
+| `time` | Time |
+| `datetime-local` | Local date and time |
+| `month` | Month and year |
+| `week` | Week and year |
+| `checkbox` | Multiple independent selections |
+| `radio` | One selection from a group |
+| `file` | File selection |
+| `range` | Range selection |
+| `color` | Color selection |
+| `search` | Search text |
+| `hidden` | Hidden submitted value |
+| `submit` | Submit form |
+| `reset` | Reset form |
+| `button` | General button |
+
+---
