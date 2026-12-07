@@ -301,3 +301,175 @@ my-project/
 - Forgetting `../` when moving between folders
 
 ---
+## 6. Figure and Figcaption
+
+### English Explanation
+The `<figure>` element represents self-contained content, such as an image, diagram, illustration, or code example. The `<figcaption>` element provides a caption or description for that content.
+
+### সহজ বাংলা Explanation
+`<figure>` দিয়ে image বা diagram-এর মতো content-কে একটি meaningful group হিসেবে রাখা হয়। `<figcaption>` দিয়ে সেই image বা content-এর caption দেওয়া হয়।
+
+### Syntax
+```html
+<figure>
+    <img src="mountain.jpg" alt="A mountain landscape">
+    <figcaption>Beautiful mountain landscape</figcaption>
+</figure>
+```
+
+### Code Example
+```html
+<article>
+    <h2>Nature Photography</h2>
+
+    <figure>
+        <img
+            src="images/forest.jpg"
+            alt="A green forest with tall trees"
+            width="500"
+            height="300"
+        >
+
+        <figcaption>
+            Figure 1: A beautiful green forest.
+        </figcaption>
+    </figure>
+</article>
+```
+
+### Expected Output
+The webpage displays an image with a caption below it.
+
+### Real-life Use Cases
+- Blog article images
+- Educational diagrams
+- Scientific illustrations
+- Photography galleries
+- Charts and graphs
+
+> **Important:** A `<figure>` does not have to contain an image. It can also contain other self-contained content.
+
+---
+
+## 7. Responsive Images
+
+### English Explanation
+Responsive images adapt to different screen sizes and available layout space. A responsive image should fit its container without overflowing or breaking the layout.
+
+A common CSS technique is:
+```css
+img {
+    max-width: 100%;
+    height: auto;
+}
+```
+
+### সহজ বাংলা Explanation
+Responsive image এমন image, যা mobile, tablet এবং desktop-এর মতো বিভিন্ন screen size অনুযায়ী নিজের জায়গা adjust করতে পারে। সাধারণত `max-width: 100%` এবং `height: auto` ব্যবহার করা হয়।
+
+### Code Example
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image</title>
+
+    <style>
+        .responsive-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Responsive Image Example</h1>
+
+    <img
+        src="images/nature.jpg"
+        alt="Beautiful nature"
+        class="responsive-image"
+        width="1200"
+        height="800"
+    >
+
+</body>
+</html>
+```
+
+### How It Works
+- `max-width: 100%` prevents the image from becoming wider than its container.
+- `height: auto` preserves the image's aspect ratio.
+- `display: block` removes the extra inline-image baseline space.
+
+### Real-life Use Cases
+- Mobile-friendly websites
+- Responsive blog layouts
+- Product galleries
+- Portfolio websites
+
+---
+
+## 8. Srcset and Sizes
+
+### English Explanation
+The `srcset` attribute provides multiple image files so the browser can choose an appropriate image. The `sizes` attribute describes how much space the image is expected to occupy at different viewport widths. Together, they help browsers select suitable image resources.
+
+### সহজ বাংলা Explanation
+একই image-এর একাধিক size থাকলে `srcset` দিয়ে সেগুলো browser-কে দেওয়া যায়। `sizes` browser-কে জানায় বিভিন্ন screen size-এ image কতটুকু জায়গা নেবে। এতে browser প্রয়োজন অনুযায়ী উপযুক্ত image নির্বাচন করতে পারে।
+
+### Syntax
+```html
+<img
+    src="small.jpg"
+    srcset="small.jpg 480w, medium.jpg 800w, large.jpg 1200w"
+    sizes="(max-width: 600px) 100vw, (max-width: 1000px) 80vw, 800px"
+    alt="Nature landscape"
+>
+```
+
+### Code Example
+```html
+<img
+    src="images/nature-800.jpg"
+    srcset="
+        images/nature-480.jpg 480w,
+        images/nature-800.jpg 800w,
+        images/nature-1200.jpg 1200w
+    "
+    sizes="
+        (max-width: 600px) 100vw,
+        (max-width: 1000px) 80vw,
+        800px
+    "
+    alt="Green forest landscape"
+    width="1200"
+    height="800"
+>
+```
+
+### Understanding `w` Descriptors
+
+| Descriptor | Meaning |
+| :--- | :--- |
+| `480w` | Image resource is 480 pixels wide |
+| `800w` | Image resource is 800 pixels wide |
+| `1200w` | Image resource is 1200 pixels wide |
+
+### Important Difference
+- `src` provides a default image fallback.
+- `srcset` provides multiple image candidates.
+- `sizes` describes the expected rendered image width under different conditions.
+
+> **Note:** `srcset` can also use pixel-density descriptors such as `1x` and `2x`. Do not mix width (`w`) and pixel-density (`x`) descriptors in the same `srcset`.
+
+### Real-life Use Cases
+- High-resolution product images
+- Mobile and desktop image optimization
+- Responsive photography websites
+- Performance-focused websites
+
+---
