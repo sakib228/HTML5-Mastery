@@ -1,8 +1,8 @@
-# Phase 05 — Images & Graphics
+# Phase 06 — Images & Graphics
 
 - **Level:** Beginner to Intermediate
 - **Technology:** HTML5
-- **Phase:** 05
+- **Phase:** 06
 - **Folder:** `05-Images-and-Graphics/`
 - **Goal:** Learn how to add images, control their dimensions, create responsive images, use SVG graphics, and build image maps in HTML.
 
@@ -121,5 +121,183 @@ The browser displays the image if the specified source exists and is accessible.
 - Loading product images from an image server
 
 > **Important:** External image URLs may stop working if the remote image is deleted or access is restricted.
+
+---
+## 3. Alt Attribute
+
+### English Explanation
+The `alt` attribute provides alternative text for an image. It is useful when:
+- An image cannot load.
+- A screen reader describes the page to a visually impaired user.
+- The image is unavailable.
+
+Good `alt` text describes the meaningful information of an image.
+
+### সহজ বাংলা Explanation
+কোনো image load না হলে অথবা screen reader ব্যবহার করলে `alt` attribute ছবির বিকল্প description দেয়। এটি website accessibility এবং SEO-এর জন্যও গুরুত্বপূর্ণ।
+
+### Syntax
+```html
+<img src="student.jpg" alt="A student reading a book">
+```
+
+### Code Example
+```html
+<h2>Student Profile</h2>
+
+<img
+    src="student.jpg"
+    alt="A student reading a programming book"
+>
+```
+
+### Decorative Images
+যদি কোনো image শুধু decoration-এর জন্য ব্যবহার করা হয় এবং অতিরিক্ত তথ্য না দেয়, তাহলে empty `alt` ব্যবহার করা যায়।
+
+```html
+<img src="decorative-line.png" alt="">
+```
+
+### Good vs Bad Alt Text
+
+| Bad Alt Text | Better Alt Text |
+| :--- | :--- |
+| `image` | A red bicycle beside a tree |
+| `photo` | A student writing in a notebook |
+| `picture123` | A golden retriever playing in a park |
+
+### Real-life Use Cases
+- Screen-reader accessibility
+- Image fallback information
+- Better understanding of image content
+- Supporting accessible websites
+
+> **Important:** `alt` attribute-এ keyword stuffing করা উচিত নয়। Image-এর প্রকৃত অর্থ বর্ণনা করো।
+
+---
+
+## 4. Width and Height
+
+### English Explanation
+The `width` and `height` attributes define the displayed dimensions of an image. They help the browser reserve the required space before the image loads, reducing unexpected layout shifts. HTML dimension values are generally specified in CSS pixels.
+
+### সহজ বাংলা Explanation
+`width` দিয়ে image-এর প্রস্থ এবং `height` দিয়ে উচ্চতা নির্ধারণ করা হয়। এগুলো ব্যবহার করলে image load হওয়ার আগেই browser তার জন্য জায়গা রাখতে পারে।
+
+### Syntax
+```html
+<img
+    src="photo.jpg"
+    alt="A beautiful landscape"
+    width="400"
+    height="300"
+>
+```
+
+### Code Example
+```html
+<img
+    src="images/mountain.jpg"
+    alt="Mountain covered with snow"
+    width="500"
+    height="300"
+>
+```
+
+### CSS Alternative
+```html
+<img
+    src="images/mountain.jpg"
+    alt="Snow-covered mountain"
+    class="mountain-image"
+>
+```
+
+```css
+.mountain-image {
+    width: 500px;
+    height: auto;
+}
+```
+
+### Important Concept
+If you change only the width and want to preserve the image's original proportions, use `height: auto` in CSS. If both width and height are forced to unrelated proportions, the image may look stretched or distorted.
+
+### Real-life Use Cases
+- Product image sizing
+- Profile image dimensions
+- Blog thumbnails
+- Image layout stability
+
+---
+
+## 5. Image Paths
+
+### English Explanation
+An image path tells the browser where an image file is located. There are two common types:
+1. Relative path
+2. Absolute path
+
+### সহজ বাংলা Explanation
+Image path হলো image file-এর location বা ঠিকানা। Project folder-এর ভেতরে image থাকলে relative path ব্যবহার করা যায়। আর সম্পূর্ণ web address থাকলে absolute URL ব্যবহার করা হয়।
+
+### Example Folder Structure
+```text
+my-project/
+│
+├── index.html
+│
+├── images/
+│   ├── profile.jpg
+│   └── nature.png
+│
+└── pages/
+    └── about.html
+```
+
+### Relative Path Examples
+
+1. **Same folder:**
+```html
+<img src="profile.jpg" alt="Profile">
+```
+
+2. **Inside a subfolder:**
+```html
+<img src="images/profile.jpg" alt="Profile">
+```
+
+3. **Move one directory up:**
+```html
+<img src="../images/profile.jpg" alt="Profile">
+```
+
+4. **From `pages/about.html` to the main `images` folder:**
+```html
+<img src="../images/nature.png" alt="Nature">
+```
+
+### Absolute URL Example
+```html
+<img
+    src="[https://example.com/assets/logo.png](https://example.com/assets/logo.png)"
+    alt="Company logo"
+>
+```
+
+### Path Symbols
+
+| Symbol | Meaning |
+| :--- | :--- |
+| `./` | Current directory |
+| `../` | Parent directory |
+| `/` | Root-relative path |
+| `https://` | External web address |
+
+### Common Mistakes
+- Writing the wrong folder name
+- Using the wrong file extension
+- Ignoring uppercase and lowercase differences on case-sensitive servers
+- Forgetting `../` when moving between folders
 
 ---
