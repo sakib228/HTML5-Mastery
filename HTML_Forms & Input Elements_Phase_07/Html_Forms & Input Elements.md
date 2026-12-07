@@ -438,3 +438,222 @@ Creates a button without a built-in submit action.
 | `button` | General button |
 
 ---
+## 6. Input Attributes
+
+### English Explanation
+Input attributes control the behavior, value, validation, and appearance of form fields.
+
+### সহজ বাংলা Explanation
+Input-এর attribute ব্যবহার করে field-এর behavior control করা যায়। যেমন input বাধ্যতামূলক করা, minimum বা maximum value নির্ধারণ করা, character limit দেওয়া ইত্যাদি।
+
+### Common Attributes
+
+1. **Required**
+```html
+<input type="text" name="username" required>
+```
+The field must be completed before normal form submission.
+
+2. **Placeholder**
+```html
+<input type="text" placeholder="Enter your name">
+```
+Displays a hint inside an empty field.
+
+3. **Value**
+```html
+<input type="text" name="country" value="Bangladesh">
+```
+Sets the initial value.
+
+4. **Min and Max**
+```html
+<input type="number" name="age" min="18" max="60">
+```
+Defines the allowed numeric range.
+
+5. **Minlength and Maxlength**
+```html
+<input type="text" name="username" minlength="3" maxlength="20">
+```
+Defines minimum and maximum text length.
+
+6. **Step**
+```html
+<input type="number" name="price" min="0" step="0.5">
+```
+Defines valid increments.
+
+7. **Readonly**
+```html
+<input type="text" name="student-id" value="CSE-101" readonly>
+```
+The user cannot edit the value, but it can still be submitted if it has a `name`.
+
+8. **Disabled**
+```html
+<input type="text" name="username" value="Sakib" disabled>
+```
+The field is disabled and is not submitted with the form.
+
+9. **Multiple**
+```html
+<input type="file" name="documents" multiple>
+```
+Allows selecting multiple files.
+
+10. **Checked**
+```html
+<input type="checkbox" name="subscribe" checked>
+```
+Makes a checkbox initially selected. It also works with radio inputs.
+
+11. **Autocomplete**
+```html
+<input type="email" name="email" autocomplete="email">
+```
+Provides a hint to the browser about autofill.
+
+12. **Autofocus**
+```html
+<input type="text" name="username" autofocus>
+```
+Requests focus when the page loads.
+
+13. **Pattern**
+```html
+<input type="text" name="code" pattern="[A-Z]{3}[0-9]{3}">
+```
+Defines a regular-expression pattern for validation.
+
+14. **Accept**
+```html
+<input type="file" name="photo" accept="image/*">
+```
+Suggests which file types the file picker should allow. It is not a security check.
+
+### Important Difference: Readonly vs Disabled
+
+| Feature | Readonly | Disabled |
+| :--- | :--- | :--- |
+| User can edit? | No | No |
+| Can receive focus? | Generally yes | No |
+| Submitted with form? | Yes | No |
+| Can be required? | No | Not applicable |
+
+---
+
+## 7. Label and Placeholder
+
+### English Explanation
+The `<label>` element provides a text description for a form control. The `placeholder` attribute provides a short hint inside an input field. A label and a placeholder have different purposes.
+
+### সহজ বাংলা Explanation
+`label` user-কে জানায় input field-এ কী দিতে হবে। `placeholder` input-এর ভিতরে একটি temporary hint দেখায়। Placeholder কখনো label-এর বিকল্প নয়।
+
+### Method 1 — Using `for` and `id`
+```html
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email">
+```
+The `for` value must match the input's `id`.
+
+### Method 2 — Wrapping the Input
+```html
+<label>
+    Full Name:
+    <input type="text" name="fullname">
+</label>
+```
+
+### Placeholder Example
+```html
+<label for="username">Username:</label>
+
+<input
+    type="text"
+    id="username"
+    name="username"
+    placeholder="Enter your username"
+>
+```
+
+### Label vs Placeholder
+
+| Label | Placeholder |
+| :--- | :--- |
+| Describes the field | Gives a short hint |
+| Remains visible | Disappears or changes as the user types |
+| Important for accessibility | Not a replacement for a label |
+| Connected using `for` and `id` | Added as an input attribute |
+
+### Best Practice
+```html
+<label for="email">Email Address</label>
+<input
+    type="email"
+    id="email"
+    name="email"
+    placeholder="example@email.com"
+>
+```
+
+---
+
+## 8. Textarea
+
+### English Explanation
+The `<textarea>` element creates a multi-line text input field. It is useful when users need to enter longer text. Unlike `<input>`, `<textarea>` has an opening and closing tag.
+
+### সহজ বাংলা Explanation
+এক লাইনের পরিবর্তে অনেক লাইন text input নেওয়ার জন্য `<textarea>` ব্যবহার করা হয়। যেমন message, feedback, address বা description লেখার জন্য।
+
+### Syntax
+```html
+<textarea name="message"></textarea>
+```
+
+### Code Example
+```html
+<form>
+
+    <label for="message">Your Message:</label>
+
+    <textarea
+        id="message"
+        name="message"
+        rows="5"
+        cols="40"
+        placeholder="Write your message here..."
+    ></textarea>
+
+    <button type="submit">Send</button>
+
+</form>
+```
+
+### Important Attributes
+
+| Attribute | Purpose |
+| :--- | :--- |
+| `rows` | Defines visible text rows |
+| `cols` | Defines visible text columns |
+| `placeholder` | Displays a hint |
+| `minlength` | Minimum allowed text length |
+| `maxlength` | Maximum allowed text length |
+| `required` | Makes the field mandatory |
+| `readonly` | Prevents editing |
+
+### Real-life Use Cases
+- Contact messages
+- Product reviews
+- Feedback forms
+- Address fields
+- Blog comments
+
+> **Important:** The initial value of a `<textarea>` is placed between its opening and closing tags.
+> ```html
+> <textarea name="message">Hello, welcome!</textarea>
+> ```
+
+---
