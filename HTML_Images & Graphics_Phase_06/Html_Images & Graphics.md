@@ -666,3 +666,248 @@ SVG হলো vector-based graphics format। JPG বা PNG বড় করল
 - Navigation icons
 - Scalable illustrations
 - Simple data visualizations
+> **Important:** SVG can contain active content. Only use trusted SVG files, especially when inserting SVG markup directly into HTML.
+
+---
+
+## 12. Image Map
+
+### English Explanation
+An HTML image map allows different areas of a single image to become clickable. It uses:
+- `<map>` — Defines the image map.
+- `<area>` — Defines a clickable region.
+- `usemap` — Connects an image to a map.
+
+### সহজ বাংলা Explanation
+Image map ব্যবহার করে একটি image-এর বিভিন্ন অংশে আলাদা আলাদা clickable link তৈরি করা যায়। যেমন একটি map image-এর Bangladesh, India বা Nepal-এর আলাদা অংশে click করলে আলাদা page-এ যাওয়া যায়।
+
+### Syntax
+```html
+<img src="image.jpg" alt="Description" usemap="#map-name">
+
+<map name="map-name">
+    <area
+        shape="rect"
+        coords="x1,y1,x2,y2"
+        href="page.html"
+        alt="Clickable area"
+    >
+</map>
+```
+
+### Code Example
+```html
+<h1>Image Map Example</h1>
+
+<img
+    src="images/workplace.jpg"
+    alt="Workplace showing a computer and a phone"
+    usemap="#workplace-map"
+    width="400"
+    height="300"
+>
+
+<map name="workplace-map">
+
+    <area
+        shape="rect"
+        coords="30,40,200,250"
+        href="computer.html"
+        alt="Computer information"
+    >
+
+    <area
+        shape="rect"
+        coords="250,150,350,280"
+        href="phone.html"
+        alt="Phone information"
+    >
+
+</map>
+```
+
+### Shape Types
+
+| Shape | Meaning |
+| :--- | :--- |
+| `rect` | Rectangular area |
+| `circle` | Circular area |
+| `poly` | Polygon-shaped area |
+| `default` | Entire remaining image area |
+
+### Coordinate Examples
+
+- **Rectangle:**
+```html
+<area shape="rect" coords="20,30,200,150" href="page.html" alt="Rectangle">
+```
+
+- **Circle:**
+```html
+<area shape="circle" coords="150,150,50" href="page.html" alt="Circle">
+```
+
+- **Polygon:**
+```html
+<area shape="poly" coords="10,10,100,20,80,100" href="page.html" alt="Polygon">
+```
+
+### Real-life Use Cases
+- Interactive maps
+- Educational diagrams
+- Product diagrams
+- Clickable sections of an illustration
+
+> **Important:** Image-map coordinates are based on the image's coordinate space. Responsive resizing can make fixed coordinates difficult to maintain accurately.
+
+---
+
+## 13. Common Mistakes
+
+| Mistake | Correct Practice |
+| :--- | :--- |
+| Missing `alt` attribute | Provide meaningful `alt` text or `alt=""` for decorative images |
+| Incorrect image path | Verify folder and file names |
+| Using huge image files | Optimize image size and format |
+| Forgetting dimensions | Set `width` and `height` when known |
+| Stretching images | Use `height: auto` when preserving proportions |
+| Lazy-loading every image | Avoid lazy-loading important above-the-fold images |
+| Using text in image without accessible alternative | Provide equivalent text where needed |
+| Using `<picture>` without `<img>` | Always include an `<img>` fallback |
+| Using image maps without meaningful area labels | Add useful `alt` text to each `<area>` |
+
+---
+
+## 14. Interview Questions
+
+### Basic Questions
+
+**1. What is the `<img>` tag?**  
+The `<img>` tag is used to display images in HTML.
+
+**2. Is `<img>` a void element?**  
+Yes. It does not require a closing tag.
+
+**3. What is the purpose of the `src` attribute?**  
+It specifies the image source or location.
+
+**4. Why is the `alt` attribute important?**  
+It provides alternative text and improves accessibility.
+
+**5. What is the difference between relative and absolute image paths?**  
+A relative path points to a location based on the current document. An absolute URL specifies a complete web address.
+
+### Intermediate Questions
+
+**6. What is the purpose of `width` and `height` on an image?**  
+They define image dimensions and help the browser reserve layout space.
+
+**7. What is the difference between `<figure>` and `<figcaption>`?**  
+`<figure>` groups self-contained content, while `<figcaption>` provides its caption.
+
+**8. How can you make an image responsive?**  
+Use CSS such as `max-width: 100%; height: auto;`.
+
+**9. What is the purpose of `srcset`?**  
+It provides multiple image candidates for the browser to choose from.
+
+**10. What is the purpose of `sizes`?**  
+It tells the browser the expected rendered width of an image under different viewport conditions.
+
+**11. What is the difference between `<picture>` and `<img>`?**  
+`<img>` displays an image. `<picture>` provides alternative image sources and conditions, using an `<img>` as its fallback.
+
+**12. What is lazy loading?**  
+It delays loading off-screen images until they are near the viewport.
+
+**13. What is SVG?**  
+SVG is a vector graphics format that can scale without losing sharpness.
+
+**14. What is an image map?**  
+An image map defines multiple clickable areas within one image.
+
+**15. Why should we specify image dimensions?**  
+To reserve space and reduce unexpected layout shifts.
+
+---
+
+## 15. Practice Problems
+
+### Beginner Level
+1. Create a webpage with three images.
+2. Add meaningful `alt` text to every informative image.
+3. Display an image with custom `width` and `height`.
+4. Load an image from an `images` folder.
+5. Create a profile card with a profile image.
+
+### Intermediate Level
+1. Create a blog article using `<figure>` and `<figcaption>`.
+2. Make an image responsive using CSS.
+3. Create a gallery with at least six images.
+4. Use `loading="lazy"` for gallery images.
+5. Create a webpage using SVG icons.
+
+### Advanced Level
+1. Use `srcset` to provide three image sizes.
+2. Use `sizes` to describe responsive image widths.
+3. Use `<picture>` to show different images on mobile and desktop.
+4. Provide AVIF, WebP, and JPG image alternatives.
+5. Create an image map with at least three clickable regions.
+
+---
+
+## 16. Final Project — Responsive Image Gallery
+
+### Requirements
+Build a responsive image gallery containing:
+- A page heading.
+- At least six images.
+- Meaningful `alt` text.
+- Image captions using `<figure>` and `<figcaption>`.
+- Responsive image styling.
+- Lazy loading for gallery images.
+- Proper image `width` and `height` attributes.
+
+---
+
+## 17. Suggested Folder Structure
+
+```text
+05-Images-and-Graphics/
+│
+├── README.md
+├── 01-Image-Tag.md
+├── 02-Src-Attribute.md
+├── 03-Alt-Attribute.md
+├── 04-Width-and-Height.md
+├── 05-Image-Paths.md
+├── 06-Figure-and-Figcaption.md
+├── 07-Responsive-Images.md
+├── 08-Srcset-and-Sizes.md
+├── 09-Picture-Element.md
+├── 10-Image-Loading.md
+├── 11-SVG-in-HTML.md
+└── 12-Image-Map.md
+```
+
+---
+
+## 18. Learning Checklist
+
+- [ ] Understand the `<img>` element
+- [ ] Use the `src` attribute correctly
+- [ ] Write meaningful `alt` text
+- [ ] Set image dimensions
+- [ ] Understand relative and absolute paths
+- [ ] Use `<figure>` and `<figcaption>`
+- [ ] Create responsive images
+- [ ] Understand `srcset` and `sizes`
+- [ ] Use the `<picture>` element
+- [ ] Apply lazy loading
+- [ ] Embed SVG graphics
+- [ ] Create an image map
+
+---
+
+**Phase 05 Complete — Images & Graphics**  
+*You are now ready to use images and graphics effectively in HTML projects.*
