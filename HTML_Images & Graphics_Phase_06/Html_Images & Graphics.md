@@ -473,3 +473,196 @@ The `srcset` attribute provides multiple image files so the browser can choose a
 - Performance-focused websites
 
 ---
+## 9. Picture Element
+
+### English Explanation
+The `<picture>` element allows developers to provide different image sources for different conditions. It is useful for:
+- Art direction
+- Different image formats
+- Different screen conditions
+
+The `<source>` element is placed inside `<picture>`, followed by an `<img>` fallback.
+
+### সহজ বাংলা Explanation
+`<picture>` ব্যবহার করে screen size বা supported image format অনুযায়ী আলাদা image দেওয়া যায়। যেমন desktop-এ wide image এবং mobile-এ portrait image দেখানো সম্ভব।
+
+### Syntax
+```html
+<picture>
+    <source media="(max-width: 600px)" srcset="mobile.jpg">
+    <source media="(min-width: 601px)" srcset="desktop.jpg">
+
+    <img src="desktop.jpg" alt="Beautiful landscape">
+</picture>
+```
+
+### Code Example — Art Direction
+```html
+<picture>
+    <source
+        media="(max-width: 600px)"
+        srcset="images/mobile-banner.jpg"
+    >
+
+    <source
+        media="(min-width: 601px)"
+        srcset="images/desktop-banner.jpg"
+    >
+
+    <img
+        src="images/desktop-banner.jpg"
+        alt="Website promotional banner"
+        width="1200"
+        height="500"
+    >
+</picture>
+```
+
+### Code Example — Modern Image Format
+```html
+<picture>
+    <source srcset="images/photo.avif" type="image/avif">
+    <source srcset="images/photo.webp" type="image/webp">
+
+    <img
+        src="images/photo.jpg"
+        alt="A beautiful natural scene"
+        width="800"
+        height="500"
+    >
+</picture>
+```
+
+### Important Concepts
+- `<picture>` is a container for alternative image sources.
+- `<source>` defines image candidates and conditions.
+- `<img>` provides the fallback and carries the `alt` text.
+- The browser selects a suitable supported source.
+
+### Real-life Use Cases
+- Mobile-specific banners
+- WebP or AVIF image delivery
+- Different crops for desktop and mobile
+- Performance optimization
+
+---
+
+## 10. Image Loading
+
+### English Explanation
+The `loading` attribute controls when the browser should load an image.
+
+Common values:
+
+| Value | Meaning |
+| :--- | :--- |
+| `eager` | Load the image immediately |
+| `lazy` | Delay loading until the image is near the viewport |
+
+### সহজ বাংলা Explanation
+একটি webpage-তে অনেক image থাকলে সব image একসাথে load করার প্রয়োজন নাও হতে পারে। `loading="lazy"` ব্যবহার করলে screen-এর কাছাকাছি না আসা পর্যন্ত browser image load পিছিয়ে দিতে পারে।
+
+### Code Example — Lazy Loading
+```html
+<img
+    src="images/gallery-1.jpg"
+    alt="Mountain view"
+    loading="lazy"
+    width="600"
+    height="400"
+>
+```
+
+### Code Example — Eager Loading
+```html
+<img
+    src="images/hero-banner.jpg"
+    alt="Main website banner"
+    loading="eager"
+    width="1200"
+    height="500"
+>
+```
+
+### Best Practices
+- Use `loading="lazy"` for images below the initial viewport.
+- Avoid lazy-loading the main hero image when it is immediately visible.
+- Keep `width` and `height` dimensions to reduce layout shifts.
+- Use optimized image formats and file sizes.
+
+### Real-life Use Cases
+- Long blog pages
+- Product listing pages
+- Image galleries
+- News websites
+
+> **Important:** Lazy loading is a loading optimization, not an image compression technique.
+
+---
+
+## 11. SVG in HTML
+
+### English Explanation
+SVG stands for **Scalable Vector Graphics**. SVG is an XML-based vector image format. Unlike raster images such as JPG and PNG, SVG graphics can scale without losing sharpness.
+
+SVG can be used for:
+- Icons
+- Logos
+- Charts
+- Illustrations
+- Simple diagrams
+
+### সহজ বাংলা Explanation
+SVG হলো vector-based graphics format। JPG বা PNG বড় করলে অনেক সময় image pixelated হয়ে যায়। কিন্তু SVG সাধারণত বড় বা ছোট করলেও sharp থাকে।
+
+### Method 1 — Using SVG as an Image
+```html
+<img src="images/logo.svg" alt="Company logo" width="150" height="150">
+```
+
+### Method 2 — Inline SVG
+```html
+<svg
+    width="150"
+    height="150"
+    viewBox="0 0 150 150"
+    xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)"
+    role="img"
+    aria-labelledby="circle-title"
+>
+    <title id="circle-title">Blue circle</title>
+
+    <circle
+        cx="75"
+        cy="75"
+        r="60"
+        fill="blue"
+    />
+</svg>
+```
+
+### Understanding SVG Attributes
+
+| Attribute | Meaning |
+| :--- | :--- |
+| `width` | SVG display width |
+| `height` | SVG display height |
+| `viewBox` | Defines the SVG coordinate system |
+| `circle` | Draws a circle |
+| `cx` | Circle center X position |
+| `cy` | Circle center Y position |
+| `r` | Circle radius |
+| `fill` | Defines the fill color |
+
+### Method 3 — SVG as a Link
+```html
+<a href="index.html">
+    <img src="images/home-icon.svg" alt="Home">
+</a>
+```
+
+### Real-life Use Cases
+- Website logos
+- Navigation icons
+- Scalable illustrations
+- Simple data visualizations
