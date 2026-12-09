@@ -265,4 +265,297 @@ The `<header>` element represents introductory content for a webpage or a sectio
 - Blog article heading.
 - News article introduction.
 - Section introduction.
-পরের অংশগুলো (Section 04 থেকে শুরু করে) পাঠান, আমি ঠিক এই ফরম্যাটেই সাজিয়ে দিচ্ছি যাতে আপনি নিচে নিচে পেস্ট করে নিতে পারেন।
+---
+
+## 04. Nav Element
+
+### English Explanation
+The `<nav>` element represents a section of a webpage containing major navigation links. It helps users navigate between important pages or sections.
+
+**Common examples:**
+- Main navigation menu.
+- Sidebar navigation.
+- Table of contents navigation.
+- Footer navigation.
+
+> **Note:** Not every group of links needs to be inside `<nav>`. Use it for important navigation sections.
+
+### সহজ বাংলা Explanation
+`<nav>` element দিয়ে website-এর গুরুত্বপূর্ণ navigation links তৈরি করা হয়। যেমন Home, About, Services, Contact ইত্যাদি link।
+
+### Syntax
+```html
+<nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+</nav>
+```
+
+### Code Example
+```html
+<header>
+    <h1>My Portfolio</h1>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+```
+
+### Multiple Navigation Example
+```html
+<nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/courses">Courses</a>
+</nav>
+
+<nav aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true"> / </span>
+    <a href="/courses">Courses</a>
+    <span aria-hidden="true"> / </span>
+    <span>HTML</span>
+</nav>
+```
+
+### Important Attributes
+- `aria-label` can provide an accessible name when there are multiple navigation landmarks.
+
+### Real-life Use Cases
+- Main menu.
+- Sidebar menu.
+- Breadcrumb navigation.
+- Table of contents.
+- Footer navigation.
+
+---
+
+## 05. Main Element
+
+### English Explanation
+The `<main>` element represents the dominant content of the document. It contains content that is directly related to the primary purpose of the webpage. A document should have only one visible `<main>` element.
+
+**The `<main>` element should not be placed inside:**
+- `<article>`
+- `<aside>`
+- `<footer>`
+- `<header>`
+- `<nav>`
+
+### সহজ বাংলা Explanation
+`<main>` হলো webpage-এর সবচেয়ে গুরুত্বপূর্ণ বা প্রধান content রাখার জায়গা। যেমন একটি blog page-এর article, একটি course page-এর lesson content অথবা একটি portfolio page-এর main projects section। সাধারণত একটি webpage-এ একটি `<main>` element ব্যবহার করা হয়।
+
+### Syntax
+```html
+<main>
+    <!-- Main page content -->
+</main>
+```
+
+### Code Example
+```html
+<header>
+    <h1>My Learning Website</h1>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/courses">Courses</a>
+</nav>
+
+<main>
+    <h2>Welcome to HTML Learning</h2>
+
+    <p>
+        Learn HTML step by step.
+    </p>
+
+    <section>
+        <h2>Available Courses</h2>
+        <p>HTML, CSS and JavaScript.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Copyright 2026</p>
+</footer>
+```
+
+### Important Points
+- Use one `<main>` element for the primary page content.
+- Do not use `<main>` for repeated site-wide content such as the header or footer.
+- `<main>` represents the central content of the page.
+- A page can have several sections inside `<main>`.
+
+### Real-life Use Cases
+- Main blog content.
+- Product details.
+- Course lesson content.
+- Portfolio projects.
+- News article content.
+
+---
+
+## 06. Section Element
+
+### English Explanation
+The `<section>` element represents a thematic grouping of content. A section usually has a heading that describes its topic. It helps organize related content into meaningful groups.
+
+### সহজ বাংলা Explanation
+একটি webpage-এর related content-কে আলাদা আলাদা topic অনুযায়ী group করার জন্য `<section>` ব্যবহার করা হয়।
+
+**যেমন:**
+- About section.
+- Services section.
+- Skills section.
+- Contact section.
+
+সাধারণত প্রতিটি section-এর একটি heading থাকা উচিত।
+
+### Syntax
+```html
+<section>
+    <h2>About Us</h2>
+    <p>Information about our website.</p>
+</section>
+```
+
+### Code Example
+```html
+<main>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student
+            learning web development.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <p>Here are some of my projects.</p>
+    </section>
+</main>
+```
+
+### Section vs Div
+
+| Section (`<section>`) | Div (`<div>`) |
+| :--- | :--- |
+| Semantic element | Non-semantic element |
+| Represents a thematic group | General-purpose container |
+| Usually has a heading | Does not require a heading |
+| Provides structural meaning | Does not provide specific meaning |
+
+### When Should You Use Section?
+- Use `<section>` when the content represents a distinct topic or thematic part of a document.
+- Do not use `<section>` only to apply CSS styling. Use `<div>` for a generic styling container.
+
+### Real-life Use Cases
+- About section.
+- Services section.
+- Course modules.
+- Portfolio sections.
+- Product feature sections.
+
+---
+
+## 07. Article Element
+
+### English Explanation
+The `<article>` element represents independent, self-contained content. It should make sense on its own, even when separated from the surrounding page.
+
+**Common examples:**
+- Blog posts.
+- News articles.
+- Forum posts.
+- Product reviews.
+- User comments.
+
+### সহজ বাংলা Explanation
+`<article>` এমন content-এর জন্য ব্যবহার করা হয়, যেটি webpage থেকে আলাদা করলেও নিজের meaning ধরে রাখতে পারে। যেমন একটি blog post বা news article।
+
+### Syntax
+```html
+<article>
+    <h2>Article Title</h2>
+    <p>Article content goes here.</p>
+</article>
+```
+
+### Code Example
+```html
+<article>
+    <header>
+        <h2>Why Learn HTML?</h2>
+
+        <p>
+            Published by Sakib
+            <time datetime="2026-12-10">
+                December 10, 2026
+            </time>
+        </p>
+    </header>
+
+    <p>
+        HTML is the foundation of web development.
+        It helps developers create structured webpages.
+    </p>
+
+    <footer>
+        <p>Category: Web Development</p>
+    </footer>
+</article>
+```
+
+### Multiple Articles Example
+```html
+<main>
+    <h1>Latest Blog Posts</h1>
+
+    <article>
+        <h2>Learn HTML</h2>
+        <p>HTML is used to structure webpages.</p>
+    </article>
+
+    <article>
+        <h2>Learn CSS</h2>
+        <p>CSS is used to style webpages.</p>
+    </article>
+
+    <article>
+        <h2>Learn JavaScript</h2>
+        <p>JavaScript adds interactivity.</p>
+    </article>
+</main>
+```
+
+### Article vs Section
+
+| Article (`<article>`) | Section (`<section>`) |
+| :--- | :--- |
+| Independent content | Thematic grouping |
+| Can stand alone | Usually part of a larger page |
+| Examples: blog post, news story | Examples: About, Services, Skills |
+| Can contain sections | Can contain articles |
+
+### Real-life Use Cases
+- Blog posts.
+- News stories.
+- Product reviews.
+- Forum discussions.
+- User-generated content.
