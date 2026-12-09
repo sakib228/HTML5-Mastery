@@ -916,4 +916,204 @@ The `<address>` element provides contact information for the nearest `<article>`
     </address>
 </article>
 ```
-বাকি অংশগুলো (Section 13 থেকে 18 পর্যন্ত) দিন, আমি একইভাবে সাজিয়ে দিচ্ছি।
+### Important Points
+- Use `<address>` for contact information.
+- It does not automatically make text an email link.
+- Use `mailto:` to create an email link.
+- Use `tel:` to create a telephone link.
+
+### Real-life Use Cases
+- Author contact details.
+- Company contact information.
+- Blog author information.
+- Organization website footer.
+
+---
+
+## 13. Search Element
+
+### English Explanation
+The `<search>` element represents a part of a webpage that contains search or filtering controls. It provides semantic meaning to search-related functionality.
+
+**It is commonly used for:**
+- Website search forms.
+- Product filters.
+- Search controls.
+- Content filtering interfaces.
+
+### সহজ বাংলা Explanation
+`<search>` element দিয়ে webpage-এর search-related অংশ বোঝানো হয়। যেমন website-এর search box বা product filtering form।
+
+### Syntax
+```html
+<search>
+    <form action="/search" method="get">
+        <input type="search" name="q">
+        <button type="submit">Search</button>
+    </form>
+</search>
+```
+
+### Code Example
+```html
+<header>
+    <h1>My Learning Website</h1>
+
+    <search>
+        <form action="/search" method="get">
+            <label for="site-search">
+                Search Tutorials:
+            </label>
+
+            <input
+                type="search"
+                id="site-search"
+                name="q"
+                placeholder="Search HTML tutorials..."
+            >
+
+            <button type="submit">
+                Search
+            </button>
+        </form>
+    </search>
+</header>
+```
+
+### Important Difference
+`<search>` and `<input type="search">` are not the same.
+
+| `<search>` | `<input type="search">` |
+| :--- | :--- |
+| Semantic container | Input control |
+| Represents search functionality | Collects search text |
+| Can contain a search form | Used inside a form or other suitable context |
+
+### Real-life Use Cases
+- Website search.
+- Blog search.
+- E-commerce product filtering.
+- Documentation search.
+- Search interfaces.
+
+---
+
+## 14. Dialog Element
+
+### English Explanation
+The `<dialog>` element represents a dialog box or interactive modal window.
+
+**It can be used to display:**
+- Confirmation messages.
+- Login dialogs.
+- Notifications.
+- Form dialogs.
+- Important information.
+
+**JavaScript can control a dialog using methods such as:**
+- `show()`
+- `showModal()`
+- `close()`
+
+### সহজ বাংলা Explanation
+`<dialog>` element দিয়ে webpage-এ popup dialog বা modal window তৈরি করা যায়।
+
+**যেমন:**
+- Login popup.
+- Confirmation message.
+- Delete confirmation.
+- Alert information.
+
+JavaScript ব্যবহার করে dialog open এবং close করা যায়।
+
+### Syntax
+```html
+<dialog id="myDialog">
+    <p>Hello! This is a dialog.</p>
+    <button>Close</button>
+</dialog>
+```
+
+### Code Example — Modal Dialog
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Dialog Example</title>
+</head>
+
+<body>
+
+    <h1>HTML Dialog Example</h1>
+
+    <button id="openDialog">
+        Open Dialog
+    </button>
+
+    <dialog id="myDialog">
+        <h2>Welcome!</h2>
+        <p>
+            This is an HTML dialog box.
+        </p>
+        <button id="closeDialog">
+            Close
+        </button>
+    </dialog>
+
+    <script>
+        const dialog = document.getElementById("myDialog");
+        const openButton = document.getElementById("openDialog");
+        const closeButton = document.getElementById("closeDialog");
+
+        openButton.addEventListener("click", () => {
+            dialog.showModal();
+        });
+
+        closeButton.addEventListener("click", () => {
+            dialog.close();
+        });
+    </script>
+
+</body>
+
+</html>
+```
+
+### Important Dialog Methods
+
+| Method | Purpose |
+| :--- | :--- |
+| `show()` | Opens a non-modal dialog |
+| `showModal()` | Opens a modal dialog |
+| `close()` | Closes the dialog |
+
+### Dialog Attributes
+
+| Attribute | Purpose |
+| :--- | :--- |
+| `open` | Indicates that the dialog is open |
+| `id` | Identifies the dialog |
+| `autofocus` | Requests focus when the dialog opens |
+
+### Modal vs Non-Modal
+
+| Modal Dialog | Non-Modal Dialog |
+| :--- | :--- |
+| Opened with `showModal()` | Opened with `show()` |
+| Blocks interaction with the rest of the page | Allows interaction with the rest of the page |
+| Appears in the modal layer | Appears in normal document rendering |
+
+### Real-life Use Cases
+- Login popup.
+- Confirmation dialog.
+- Delete confirmation.
+- Subscription popup.
+- Important notification.
+
+---
