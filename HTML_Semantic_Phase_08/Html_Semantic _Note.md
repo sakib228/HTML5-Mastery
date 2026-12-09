@@ -559,3 +559,238 @@ The `<article>` element represents independent, self-contained content. It shoul
 - Product reviews.
 - Forum discussions.
 - User-generated content.
+---
+
+## 08. Aside Element
+
+### English Explanation
+The `<aside>` element represents content that is indirectly related to the main content. It is commonly used for complementary information.
+
+**Examples:**
+- Sidebar.
+- Related articles.
+- Advertisements.
+- Author information.
+- Additional resources.
+
+### সহজ বাংলা Explanation
+`<aside>` দিয়ে main content-এর সাথে সম্পর্কিত কিন্তু মূল content-এর অংশ নয়—এমন অতিরিক্ত information রাখা হয়। যেমন blog website-এর sidebar-এ related posts, author information অথবা popular articles।
+
+### Syntax
+```html
+<aside>
+    <h2>Related Articles</h2>
+    <p>Explore more articles.</p>
+</aside>
+```
+
+### Code Example
+```html
+<main>
+    <article>
+        <h1>Introduction to HTML</h1>
+
+        <p>
+            HTML is the standard markup language
+            for creating webpages.
+        </p>
+    </article>
+
+    <aside>
+        <h2>Related Posts</h2>
+
+        <ul>
+            <li><a href="#css">Introduction to CSS</a></li>
+            <li><a href="#js">Introduction to JavaScript</a></li>
+            <li><a href="#html5">HTML5 Features</a></li>
+        </ul>
+    </aside>
+</main>
+```
+
+### Important Points
+- Aside content should be related to surrounding content.
+- It can be used inside or outside an `<article>`.
+- It does not automatically create a sidebar layout.
+- CSS controls its visual position.
+
+### Real-life Use Cases
+- Blog sidebar.
+- Related posts.
+- Author profile.
+- Advertisement area.
+- Additional reading resources.
+
+---
+
+## 09. Footer Element
+
+### English Explanation
+The `<footer>` element represents footer information for its nearest sectioning content or the page itself.
+
+**It commonly contains:**
+- Copyright information.
+- Contact information.
+- Author information.
+- Related links.
+- Social media links.
+
+> **Note:** A webpage can contain multiple `<footer>` elements. For example, an `<article>` can have its own footer, and the entire webpage can have another footer.
+
+### সহজ বাংলা Explanation
+`<footer>` হলো webpage বা কোনো article/section-এর শেষের information রাখার element।
+
+**যেমন:**
+- Copyright.
+- Contact information.
+- Social media links.
+- Website policies.
+- Author details.
+
+### Syntax
+```html
+<footer>
+    <p>Copyright 2026 My Website</p>
+</footer>
+```
+
+### Code Example
+```html
+<footer>
+    <h2>Learn With Sakib</h2>
+
+    <p>
+        Learn HTML, CSS and JavaScript.
+    </p>
+
+    <nav aria-label="Footer navigation">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms and Conditions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <p>
+        &copy; 2026 Learn With Sakib.
+        All rights reserved.
+    </p>
+</footer>
+```
+
+### Article Footer Example
+```html
+<article>
+    <h2>HTML Introduction</h2>
+
+    <p>
+        HTML is used to structure web content.
+    </p>
+
+    <footer>
+        <p>Written by Sakib</p>
+    </footer>
+</article>
+```
+
+### Header vs Footer
+
+| Header (`<header>`) | Footer (`<footer>`) |
+| :--- | :--- |
+| Introductory content | Closing or supplementary information |
+| Often contains title and navigation | Often contains copyright and related links |
+| Appears near the beginning of a section | Appears near the end of a section |
+
+### Real-life Use Cases
+- Website footer.
+- Article author information.
+- Copyright notice.
+- Privacy and policy links.
+
+---
+
+## 10. Details and Summary
+
+### English Explanation
+The `<details>` element creates a disclosure widget that users can open and close. The `<summary>` element provides the visible heading or label for that widget. By default, the content inside `<details>` is hidden until the user opens it.
+
+### সহজ বাংলা Explanation
+`<details>` এবং `<summary>` দিয়ে এমন content তৈরি করা যায়, যেটি user click করলে open হবে এবং আবার click করলে close হবে। যেমন FAQ section-এ question click করলে answer দেখা যায়।
+
+### Syntax
+```html
+<details>
+    <summary>What is HTML?</summary>
+
+    <p>
+        HTML is the standard markup language
+        for creating webpages.
+    </p>
+</details>
+```
+
+### Code Example — FAQ
+```html
+<h2>Frequently Asked Questions</h2>
+
+<details>
+    <summary>What is HTML?</summary>
+    <p>
+        HTML stands for HyperText Markup Language.
+    </p>
+</details>
+
+<details>
+    <summary>What is CSS?</summary>
+    <p>
+        CSS is used to style HTML elements.
+    </p>
+</details>
+
+<details>
+    <summary>What is JavaScript?</summary>
+    <p>
+        JavaScript adds interactivity to webpages.
+    </p>
+</details>
+```
+
+### Open Attribute
+The `open` attribute makes the `<details>` element initially expanded.
+
+```html
+<details open>
+    <summary>About HTML</summary>
+
+    <p>HTML is a markup language.</p>
+</details>
+```
+
+### Important Attributes
+
+| Attribute | Purpose |
+| :--- | :--- |
+| `open` | Opens the `<details>` element by default |
+| `name` | Groups disclosure widgets so only one in the group is open at a time in supporting browsers |
+
+### Real-life Use Cases
+- FAQ section.
+- Expandable information.
+- Product specifications.
+- Help sections.
+- Documentation pages.
+
+---
+
+## 11. Time Element
+
+### English Explanation
+The `<time>` element represents a specific time, date, or duration. The `datetime` attribute provides a machine-readable value. It helps browsers and other tools understand the date or time represented by the content.
+
+### সহজ বাংলা Explanation
+`<time>` element দিয়ে webpage-এ date, time অথবা duration বোঝানো যায়। `datetime` attribute ব্যবহার করে date/time-এর machine-readable format দেওয়া যায়।
+
+### Syntax
+```html
+<time datetime="2026-12-10">
+    December 10, 2026
+</time>
+```
