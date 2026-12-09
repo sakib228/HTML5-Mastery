@@ -1,92 +1,127 @@
-HTML Mastery — Semantic HTML5 Practice Problems & Solutions
+# Phase 08 — Semantic HTML5
 
-Phase: 08 — Semantic HTML5
-Level: Beginner to Advanced
-Total Practice Problems: 30
-Goal: Practice semantic HTML elements and build meaningful, accessible webpage structures.
+- **Level:** Beginner to Intermediate
+- **Folder:** `08-Semantic-HTML/`
+- **Goal:** Understand semantic HTML elements and learn how to build meaningful, accessible, and well-structured webpages.
 
-Table of Contents
+---
 
-Basic Semantic HTML Practice
+## Table of Contents
 
-Intermediate Semantic HTML Practice
+1. [What is Semantic HTML?](#01-what-is-semantic-html)
+2. [Non-Semantic vs Semantic](#02-non-semantic-vs-semantic)
+3. [Header Element](#03-header-element)
+4. [Nav Element](#04-nav-element)
+5. [Main Element](#05-main-element)
+6. [Section Element](#06-section-element)
+7. [Article Element](#07-article-element)
+8. [Aside Element](#08-aside-element)
+9. [Footer Element](#09-footer-element)
+10. [Details and Summary](#10-details-and-summary)
+11. [Time Element](#11-time-element)
+12. [Address Element](#12-address-element)
+13. [Search Element](#13-search-element)
+14. [Dialog Element](#14-dialog-element)
+15. [Semantic HTML Practice](#15-semantic-html-practice)
+16. [Common Mistakes](#16-common-mistakes)
+17. [Interview Questions](#17-interview-questions)
+18. [Final Project](#18-final-project)
 
-Advanced Semantic HTML Practice
+---
 
-Real-World Challenge Projects
+## 01. What is Semantic HTML?
 
-Quick Revision — Semantic HTML
+### English Explanation
+Semantic HTML means using HTML elements that clearly describe the meaning and purpose of their content. The word **semantic** means *related to meaning*. Semantic elements tell browsers, developers, and assistive technologies what type of content an element represents.
 
-Final Learning Checklist
+**Examples:**
+- `<header>` — Introductory content or a header.
+- `<nav>` — Navigation links.
+- `<main>` — Main content of the document.
+- `<section>` — A thematic section.
+- `<article>` — Independent, self-contained content.
+- `<aside>` — Complementary content.
+- `<footer>` — Footer information.
 
-Part 01 — Basic Practice Problems
+### সহজ বাংলা Explanation
+**Semantic HTML** বলতে এমন HTML element ব্যবহার করাকে বোঝায়, যেগুলোর নাম দেখেই বোঝা যায় element-এর ভিতরে কী ধরনের content রয়েছে।
 
-Problem 01 — Create a Basic Semantic Layout
+**যেমন:**
+- `<header>` — Header বা পরিচিতিমূলক অংশ।
+- `<nav>` — Navigation menu।
+- `<main>` — Website-এর প্রধান content।
+- `<article>` — স্বাধীন article বা post।
+- `<footer>` — Footer information।
 
-Task:
+Semantic HTML ব্যবহার করলে code-এর structure সহজে বোঝা যায় এবং accessibility উন্নত হয়।
 
-Create a webpage using the following semantic elements:
-
+### Syntax
+```html
 <header>
+    <h1>My Website</h1>
+</header>
 
 <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+</nav>
 
 <main>
+    <section>
+        <h2>About Us</h2>
+        <p>Welcome to our website.</p>
+    </section>
+</main>
 
 <footer>
+    <p>&copy; 2026 My Website</p>
+</footer>
+```
 
-Solution:
+### Expected Output
+A webpage containing:
+1. Website heading.
+2. Navigation links.
+3. Main content section.
+4. Footer information.
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-</head>
-<body>
+### Why Use Semantic HTML?
+1. Improves accessibility.
+2. Makes code easier to understand.
+3. Improves maintainability.
+4. Helps search engines understand page structure.
+5. Creates a meaningful document outline for developers and assistive technologies.
 
-    <header>
-        <h1>My Website</h1>
-        <p>Welcome to my website.</p>
-    </header>
+### Real-life Use Cases
+- Blog websites.
+- News websites.
+- E-commerce websites.
+- Portfolio websites.
+- Educational platforms.
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
+---
 
-    <main id="home">
-        <h2>Welcome</h2>
-        <p>This is the main content of my website.</p>
-    </main>
+## 02. Non-Semantic vs Semantic
 
-    <footer id="contact">
-        <p>&copy; 2026 My Website. All rights reserved.</p>
-    </footer>
+### English Explanation
+HTML elements can be broadly divided into two categories:
+1. **Semantic elements**
+2. **Non-semantic elements**
 
-</body>
-</html>
+Semantic elements describe the meaning of their content, whereas non-semantic elements do not describe the meaning of their content by themselves.
 
-Explanation:
+### সহজ বাংলা Explanation
+Semantic element-এর নাম দেখলেই বোঝা যায় এর কাজ কী। অন্যদিকে non-semantic element শুধু content রাখার জন্য container হিসেবে কাজ করে। এর নাম থেকে content-এর নির্দিষ্ট meaning বোঝা যায় না।
 
-<header> contains introductory content.
+### Non-Semantic Elements
+**Common examples:**
+- `<div>`
+- `<span>`
 
-<nav> contains important navigation links.
-
-<main> contains the primary page content.
-
-<footer> contains footer information.
-
-Problem 02 — Convert Non-Semantic HTML into Semantic HTML
-
-Task:
-
-Convert this non-semantic structure into semantic HTML.
-
+**Example:**
+```html
 <div class="header">
-    <h1>Learn HTML</h1>
+    <h1>My Website</h1>
 </div>
 
 <div class="navigation">
@@ -96,17 +131,15 @@ Convert this non-semantic structure into semantic HTML.
 
 <div class="main-content">
     <h2>Welcome</h2>
-    <p>Learn web development.</p>
+    <p>This is my website.</p>
 </div>
+```
 
-<div class="footer">
-    <p>Copyright 2026</p>
-</div>
-
-Solution:
-
+### Semantic Elements
+**Example:**
+```html
 <header>
-    <h1>Learn HTML</h1>
+    <h1>My Website</h1>
 </header>
 
 <nav>
@@ -116,72 +149,6 @@ Solution:
 
 <main>
     <h2>Welcome</h2>
-    <p>Learn web development.</p>
+    <p>This is my website.</p>
 </main>
-
-<footer>
-    <p>Copyright 2026</p>
-</footer>
-
-Explanation:
-
-Use semantic elements when they accurately describe the purpose of the content. Use <div> when a generic container is needed.
-
-Problem 03 — Create a Website Header
-
-Task:
-
-Create a website header containing:
-
-Website name.
-
-Short description.
-
-Navigation menu.
-
-Solution:
-
-<header>
-    <h1>Learn With Sakib</h1>
-
-    <p>Learn Web Development Step by Step.</p>
-
-    <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#courses">Courses</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-
-Explanation:
-
-The <header> element represents introductory content. The <nav> element identifies a major navigation area.
-
-Problem 04 — Create a Navigation Section
-
-Task:
-
-Create a navigation menu with five links:
-
-Home
-
-About
-
-Services
-
-Blog
-
-Contact
-
-Solution:
-
-<nav aria-label="Main navigation">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#blog">Blog</a>
-    <a href="#contact">Contact</a>
-</nav>
-
-Explanation:
+```
