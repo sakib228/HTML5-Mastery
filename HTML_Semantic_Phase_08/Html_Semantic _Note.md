@@ -794,3 +794,126 @@ The `<time>` element represents a specific time, date, or duration. The `datetim
     December 10, 2026
 </time>
 ```
+### Code Example — Date
+```html
+<p>
+    Published on:
+    <time datetime="2026-12-10">
+        December 10, 2026
+    </time>
+</p>
+```
+
+### Code Example — Time
+```html
+<p>
+    Meeting starts at:
+    <time datetime="14:30">
+        2:30 PM
+    </time>
+</p>
+```
+
+### Code Example — Date and Time
+```html
+<p>
+    Event:
+    <time datetime="2026-12-10T14:30">
+        December 10, 2026 at 2:30 PM
+    </time>
+</p>
+```
+
+### Code Example — Duration
+```html
+<p>
+    Course duration:
+    <time datetime="PT3H">
+        3 hours
+    </time>
+</p>
+```
+
+### Understanding `datetime` Values
+
+| Value | Meaning |
+| :--- | :--- |
+| `2026-12-10` | Date |
+| `14:30` | Time |
+| `2026-12-10T14:30` | Date and time |
+| `PT3H` | Duration of 3 hours |
+| `P2D` | Duration of 2 days |
+
+### Real-life Use Cases
+- Blog publication date.
+- Event schedules.
+- News timestamps.
+- Course duration.
+- Meeting information.
+
+---
+
+## 12. Address Element
+
+### English Explanation
+The `<address>` element provides contact information for the nearest `<article>` or the document.
+
+**It can include:**
+- Author contact information.
+- Organization contact details.
+- Email address.
+- Website link.
+- Physical mailing address.
+
+> **Note:** It is not intended for arbitrary postal addresses that have no connection to the relevant page or article.
+
+### সহজ বাংলা Explanation
+`<address>` element দিয়ে কোনো article বা webpage-এর author অথবা organization-এর contact information দেওয়া হয়। যেমন email, website বা যোগাযোগের ঠিকানা।
+
+### Syntax
+```html
+<address>
+    Contact: example@email.com
+</address>
+```
+
+### Code Example
+```html
+<footer>
+    <h2>Contact Information</h2>
+
+    <address>
+        Written by Sakib Hossain<br>
+
+        Email:
+        <a href="mailto:sakib@example.com">
+            sakib@example.com
+        </a>
+        <br>
+
+        Website:
+        <a href="[https://example.com](https://example.com)">
+            example.com
+        </a>
+    </address>
+</footer>
+```
+
+### Article Author Example
+```html
+<article>
+    <h2>Learning Semantic HTML</h2>
+
+    <p>
+        Semantic HTML improves document structure.
+    </p>
+
+    <address>
+        Article author:
+        <a href="mailto:author@example.com">
+            author@example.com
+        </a>
+    </address>
+</article>
+```
+বাকি অংশগুলো (Section 13 থেকে 18 পর্যন্ত) দিন, আমি একইভাবে সাজিয়ে দিচ্ছি।
