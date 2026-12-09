@@ -1117,3 +1117,462 @@ JavaScript ব্যবহার করে dialog open এবং close করা
 - Important notification.
 
 ---
+## 15. Semantic HTML Practice
+
+### Practice Goal
+Create a webpage using semantic HTML elements.
+
+**Your webpage should include:**
+- Header
+- Navigation
+- Main content
+- Section
+- Article
+- Aside
+- Footer
+- Details and Summary
+- Time
+- Address
+- Search
+- Dialog
+
+### Practice Tasks
+- **Practice 1 — Basic Semantic Layout:** Create a webpage with:
+  1. Header.
+  2. Navigation.
+  3. Main content.
+  4. Footer.
+- **Practice 2 — Blog Article:** Create a blog article using `<article>`, `<header>`, `<time>`, `<p>`, and `<footer>`.
+- **Practice 3 — Sidebar:** Create a blog layout with a main article, an `<aside>` sidebar, and related posts.
+- **Practice 4 — FAQ Section:** Use `<details>` and `<summary>` to create at least five FAQ questions.
+- **Practice 5 — Search Area:** Create a search form inside a `<search>` element.
+- **Practice 6 — Contact Information:** Use `<address>` to display author or organization contact details.
+- **Practice 7 — Dialog Popup:** Create a dialog that opens when a button is clicked and closes when another button is clicked.
+
+---
+
+## 16. Common Mistakes
+
+| Mistake | Correct Practice |
+| :--- | :--- |
+| Using `<div>` for every layout area | Use semantic elements when they match the content's meaning |
+| Using multiple visible `<main>` elements | Use one `<main>` element for the page's primary content |
+| Using `<section>` only for styling | Use `<div>` for generic styling containers |
+| Using `<article>` for every small container | Use `<article>` for independent, self-contained content |
+| Putting unrelated content inside `<aside>` | Use `<aside>` for complementary content |
+| Using `<nav>` for every group of links | Reserve `<nav>` for important navigation sections |
+| Confusing `<head>` and `<header>` | `<head>` contains metadata; `<header>` contains introductory page content |
+| Using `<address>` for every postal address | Use `<address>` for relevant author or organization contact information |
+| Using `<time>` without a meaningful `datetime` value | Provide a machine-readable `datetime` value when appropriate |
+| Using `<summary>` outside `<details>` | Place `<summary>` inside `<details>` |
+| Trying to open dialog using CSS alone | Use dialog methods (`showModal()`, `show()`) or the appropriate open behavior |
+| Thinking semantic elements automatically create layouts | Use CSS for layout and visual styling |
+
+---
+
+## 17. Interview Questions
+
+### Basic Questions
+
+1. **What is Semantic HTML?**
+   Semantic HTML means using HTML elements that describe the meaning and purpose of their content.
+
+2. **Why is Semantic HTML important?**
+   It improves accessibility, code readability, maintainability, and helps search engines understand page structure.
+
+3. **What is the difference between semantic and non-semantic elements?**
+   Semantic elements describe content meaning. Non-semantic elements are generic containers.
+
+4. **Give five examples of semantic HTML elements.**
+   `<header>`, `<nav>`, `<main>`, `<article>`, and `<footer>`.
+
+5. **What is the purpose of the `<header>` element?**
+   It represents introductory content for a page or section.
+
+6. **What is the purpose of `<nav>`?**
+   It represents a major navigation section.
+
+7. **What is the purpose of `<main>`?**
+   It represents the primary content of a document.
+
+### Intermediate Questions
+
+8. **What is the difference between `<section>` and `<article>`?**
+   `<section>` groups related thematic content. `<article>` represents independent, self-contained content.
+
+9. **What is the purpose of `<aside>`?**
+   It represents complementary content related to the surrounding content.
+
+10. **Can a webpage have multiple `<header>` elements?**
+    Yes. A page and its individual articles or sections can have their own headers.
+
+11. **Can a webpage have multiple `<footer>` elements?**
+    Yes. Different articles or sections can have their own footers.
+
+12. **How many visible `<main>` elements should a document have?**
+    Generally, one visible `<main>` element.
+
+13. **What is the purpose of `<details>`?**
+    It creates an expandable disclosure widget.
+
+14. **What is the purpose of `<summary>`?**
+    It provides the visible label for a `<details>` element.
+
+15. **What is the purpose of the `datetime` attribute?**
+    It provides a machine-readable date or time value.
+
+### Advanced Questions
+
+16. **What is the difference between `<head>` and `<header>`?**
+    `<head>` contains document metadata. `<header>` contains introductory content displayed as part of the webpage.
+
+17. **What is the difference between `<search>` and `<input type="search">`?**
+    `<search>` is a semantic container for search functionality. `<input type="search">` is an actual text input control.
+
+18. **What is the purpose of `<dialog>`?**
+    It represents an interactive dialog or modal window.
+
+19. **What is the difference between `show()` and `showModal()`?**
+    `show()` opens a non-modal dialog. `showModal()` opens a modal dialog that blocks interaction with the rest of the page.
+
+20. **Does Semantic HTML automatically improve SEO rankings?**
+    No. Semantic HTML helps search engines understand page structure, but it does not guarantee higher rankings.
+
+21. **Is `<div>` still useful when using Semantic HTML?**
+    Yes. `<div>` is useful as a generic container when no semantic element is appropriate.
+
+22. **Does `<section>` always need a heading?**
+    A section should generally have a heading that describes its topic.
+
+23. **Can an `<article>` contain a `<section>`?**
+    Yes. An article can contain multiple sections.
+
+24. **Can a `<section>` contain an `<article>`?**
+    Yes. A section can contain multiple independent articles.
+
+25. **What is the relationship between Semantic HTML and accessibility?**
+    Semantic elements provide meaningful structure that assistive technologies can use to help users understand and navigate content.
+
+---
+
+## 18. Final Project
+
+### Final Project — Semantic Blog Website
+
+#### Project Overview
+Build a complete blog website using Semantic HTML5.
+
+#### Required Structure
+Your webpage must include:
+
+1. **Header**
+   - Website logo or title.
+   - Short introduction.
+   - Navigation menu.
+2. **Navigation**
+   - Home.
+   - About.
+   - Blog.
+   - Contact.
+3. **Main Content**
+   - Main heading.
+   - Blog content.
+   - Multiple articles.
+4. **Article**
+   Each article should include:
+   - Article title.
+   - Author information.
+   - Publication date using `<time>`.
+   - Paragraphs.
+   - Optional image.
+   - Article footer.
+5. **Sidebar**
+   Use `<aside>` for:
+   - Related posts.
+   - Popular articles.
+   - Author information.
+6. **FAQ Section**
+   Use `<details>` and `<summary>`.
+7. **Search Area**
+   Use `<search>` with a search form.
+8. **Dialog**
+   Create a modal popup using `<dialog>` and JavaScript.
+9. **Footer**
+   Include:
+   - Copyright information.
+   - Contact information.
+   - Social links.
+   - Privacy policy.
+
+#### Complete Semantic Blog Website Example
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Semantic Blog Website</title>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Learn With Sakib</h1>
+        <p>Learn Web Development Step by Step</p>
+
+        <!-- Main Navigation -->
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Search Area -->
+        <search>
+            <form action="/search" method="get">
+                <label for="search">
+                    Search Blog:
+                </label>
+
+                <input
+                    type="search"
+                    id="search"
+                    name="q"
+                    placeholder="Search articles..."
+                >
+
+                <button type="submit">
+                    Search
+                </button>
+            </form>
+        </search>
+    </header>
+
+    <!-- Main Content -->
+    <main id="home">
+        <h2>Welcome to My Blog</h2>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About This Website</h2>
+            <p>
+                This website provides tutorials
+                about HTML, CSS and JavaScript.
+            </p>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog">
+            <h2>Latest Blog Posts</h2>
+
+            <!-- First Article -->
+            <article>
+                <header>
+                    <h3>Introduction to HTML</h3>
+                    <p>
+                        Published by Sakib on
+                        <time datetime="2026-12-10">
+                            December 10, 2026
+                        </time>
+                    </p>
+                </header>
+
+                <p>
+                    HTML stands for HyperText Markup Language.
+                    It is used to structure webpages.
+                </p>
+
+                <footer>
+                    <p>Category: HTML</p>
+                </footer>
+            </article>
+
+            <!-- Second Article -->
+            <article>
+                <header>
+                    <h3>Introduction to CSS</h3>
+                    <p>
+                        Published by Sakib on
+                        <time datetime="2026-12-09">
+                            December 9, 2026
+                        </time>
+                    </p>
+                </header>
+
+                <p>
+                    CSS is used to style HTML elements
+                    and create attractive webpages.
+                </p>
+
+                <footer>
+                    <p>Category: CSS</p>
+                </footer>
+            </article>
+        </section>
+
+        <!-- FAQ Section -->
+        <section>
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>What is HTML?</summary>
+                <p>
+                    HTML is a markup language
+                    used to structure webpages.
+                </p>
+            </details>
+
+            <details>
+                <summary>What is CSS?</summary>
+                <p>
+                    CSS is used to style webpages.
+                </p>
+            </details>
+        </section>
+
+        <!-- Sidebar -->
+        <aside>
+            <h2>Related Articles</h2>
+
+            <ul>
+                <li>
+                    <a href="#html">
+                        HTML Basics
+                    </a>
+                </li>
+                <li>
+                    <a href="#css">
+                        CSS Basics
+                    </a>
+                </li>
+                <li>
+                    <a href="#javascript">
+                        JavaScript Basics
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Dialog -->
+        <section>
+            <h2>Join Our Community</h2>
+
+            <button id="openDialog">
+                Join Now
+            </button>
+
+            <dialog id="joinDialog">
+                <h3>Welcome!</h3>
+                <p>
+                    Thank you for visiting our website.
+                </p>
+                <button id="closeDialog">
+                    Close
+                </button>
+            </dialog>
+        </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer id="contact">
+        <h2>Contact Information</h2>
+
+        <address>
+            Email:
+            <a href="mailto:sakib@example.com">
+                sakib@example.com
+            </a>
+        </address>
+
+        <p>
+            &copy; 2026 Learn With Sakib.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <!-- Dialog JavaScript -->
+    <script>
+        const dialog = document.getElementById("joinDialog");
+        const openButton = document.getElementById("openDialog");
+        const closeButton = document.getElementById("closeDialog");
+
+        openButton.addEventListener("click", () => {
+            dialog.showModal();
+        });
+
+        closeButton.addEventListener("click", () => {
+            dialog.close();
+        });
+    </script>
+
+</body>
+
+</html>
+```
+
+#### Expected Output
+The webpage contains:
+1. A website header.
+2. A main navigation menu.
+3. A search area.
+4. An about section.
+5. Multiple blog articles.
+6. A sidebar with related links.
+7. An FAQ section.
+8. A modal dialog.
+9. A footer with contact information.
+
+---
+
+### Suggested Folder Structure
+```text
+08-Semantic-HTML/
+│
+├── README.md
+│
+├── 01-What-is-Semantic-HTML.md
+├── 02-Non-Semantic-vs-Semantic.md
+├── 03-Header-Element.md
+├── 04-Nav-Element.md
+├── 05-Main-Element.md
+├── 06-Section-Element.md
+├── 07-Article-Element.md
+├── 08-Aside-Element.md
+├── 09-Footer-Element.md
+├── 10-Details-and-Summary.md
+├── 11-Time-Element.md
+├── 12-Address-Element.md
+├── 13-Search-Element.md
+├── 14-Dialog-Element.md
+└── 15-Semantic-HTML-Practice.md
+```
+
+### Learning Checklist
+- [ ] Understand Semantic HTML.
+- [ ] Understand Semantic vs Non-Semantic elements.
+- [ ] Use the `<header>` element.
+- [ ] Create navigation using `<nav>`.
+- [ ] Understand the `<main>` element.
+- [ ] Organize content using `<section>`.
+- [ ] Create independent content using `<article>`.
+- [ ] Use `<aside>` for complementary content.
+- [ ] Create footer sections.
+- [ ] Build expandable content using `<details>` and `<summary>`.
+- [ ] Represent dates and times using `<time>`.
+- [ ] Add contact information using `<address>`.
+- [ ] Create search areas using `<search>`.
+- [ ] Build dialogs using `<dialog>`.
+- [ ] Complete the Semantic Blog Website project.
+
+---
+
+### Phase 08 Complete — Semantic HTML5
+> **Key Takeaway:** Semantic HTML is not just about writing HTML tags. It is about giving meaning to webpage content. Use the right element for the right purpose.
+>
+> **Write Meaningful HTML. Build Accessible Websites.**
