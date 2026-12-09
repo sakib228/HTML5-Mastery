@@ -152,3 +152,117 @@ Semantic element-এর নাম দেখলেই বোঝা যায় �
     <p>This is my website.</p>
 </main>
 ```
+### Comparison Table
+
+| Feature | Semantic HTML | Non-Semantic HTML |
+| :--- | :--- | :--- |
+| **Meaning** | Describes content meaning | Does not describe specific meaning |
+| **Examples** | `<header>`, `<nav>`, `<main>`, `<article>` | `<div>`, `<span>` |
+| **Readability** | Easier to understand structure | Requires class names or context |
+| **Accessibility** | Provides meaningful structural information | Requires additional semantic structure |
+| **SEO** | Helps search engines understand content structure | Does not provide the same semantic meaning |
+| **Usage** | Meaningful page structure | General grouping and styling |
+
+### When Should You Use Them?
+- Use **semantic elements** when the content has a clear semantic purpose.
+- Use `<div>` when you need a general block container.
+- Use `<span>` when you need a general inline container.
+
+**Example:**
+```html
+<article>
+    <h2>Learning HTML</h2>
+
+    <p>
+        HTML is the standard markup language
+        for creating webpages.
+    </p>
+
+    <span class="badge">Beginner</span>
+</article>
+```
+**Here:**
+- `<article>` describes independent content.
+- `<span>` provides a generic inline container for styling.
+
+### Real-life Use Cases
+- Structuring website layouts.
+- Creating blog post containers.
+- Organizing navigation.
+- Grouping content for CSS styling.
+
+---
+
+## 03. Header Element
+
+### English Explanation
+The `<header>` element represents introductory content for a webpage or a section.
+
+**It commonly contains:**
+- Website logo.
+- Website title.
+- Navigation-related introductory content.
+- Search or introductory information.
+
+> **Note:** A webpage can contain more than one `<header>` element. For example, an `<article>` may have its own header.
+
+### সহজ বাংলা Explanation
+`<header>` element ব্যবহার করা হয় webpage বা কোনো section/article-এর introductory অংশ তৈরি করতে। সাধারণত website-এর logo, title এবং introductory content এখানে রাখা হয়।
+
+### Syntax
+```html
+<header>
+    <!-- Header content -->
+</header>
+```
+
+### Code Example
+```html
+<header>
+    <h1>Learn With Sakib</h1>
+
+    <p>Learn HTML, CSS and JavaScript.</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+```
+
+### Article Header Example
+```html
+<article>
+    <header>
+        <h2>Introduction to HTML</h2>
+        <p>Published by Sakib</p>
+    </header>
+
+    <p>
+        HTML is used to structure webpages.
+    </p>
+</article>
+```
+
+### Important Points
+- `<header>` does not automatically create a visible header design.
+- CSS controls its appearance.
+- It can be used inside an `<article>` or `<section>`.
+- It should not be confused with the `<head>` element.
+
+### `<head>` vs `<header>`
+
+| `<head>` | `<header>` |
+| :--- | :--- |
+| Contains document metadata | Contains introductory page content |
+| Not displayed as normal page content | Usually visible page content |
+| Contains `<title>`, `<meta>`, `<link>`, etc. | Contains headings, logos, introductory content |
+| Part of document structure | Part of the body content |
+
+### Real-life Use Cases
+- Website header.
+- Blog article heading.
+- News article introduction.
+- Section introduction.
+পরের অংশগুলো (Section 04 থেকে শুরু করে) পাঠান, আমি ঠিক এই ফরম্যাটেই সাজিয়ে দিচ্ছি যাতে আপনি নিচে নিচে পেস্ট করে নিতে পারেন।
