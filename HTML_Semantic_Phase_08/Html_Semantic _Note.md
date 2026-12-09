@@ -2,29 +2,30 @@ HTML Mastery — Semantic HTML5 Practice Problems & Solutions
 
 Phase: 08 — Semantic HTML5
 Level: Beginner to Advanced
-Total Problems: 30
-Folder: 08-Semantic-HTML/
-Goal: Master semantic HTML elements through practical coding exercises.
+Total Practice Problems: 30
+Goal: Practice semantic HTML elements and build meaningful, accessible webpage structures.
 
 Table of Contents
 
-Basic Level — Problems 01–10
+Basic Semantic HTML Practice
 
-Intermediate Level — Problems 11–20
+Intermediate Semantic HTML Practice
 
-Advanced Level — Problems 21–25
+Advanced Semantic HTML Practice
 
-Challenge Projects — Problems 26–30
+Real-World Challenge Projects
+
+Quick Revision — Semantic HTML
 
 Final Learning Checklist
 
-Part 1: Basic Level
+Part 01 — Basic Practice Problems
 
-Problem 01 — Create a Semantic Website Layout
+Problem 01 — Create a Basic Semantic Layout
 
 Task:
 
-Create a basic webpage using these semantic elements:
+Create a webpage using the following semantic elements:
 
 <header>
 
@@ -56,13 +57,13 @@ Solution:
         <a href="#contact">Contact</a>
     </nav>
 
-    <main>
+    <main id="home">
         <h2>Welcome</h2>
         <p>This is the main content of my website.</p>
     </main>
 
-    <footer>
-        <p>&copy; 2026 My Website</p>
+    <footer id="contact">
+        <p>&copy; 2026 My Website. All rights reserved.</p>
     </footer>
 
 </body>
@@ -74,30 +75,28 @@ Explanation:
 
 <nav> contains important navigation links.
 
-<main> contains the primary content.
+<main> contains the primary page content.
 
-<footer> contains closing information.
+<footer> contains footer information.
 
-Problem 02 — Semantic vs Non-Semantic HTML
+Problem 02 — Convert Non-Semantic HTML into Semantic HTML
 
 Task:
 
-Convert the following non-semantic layout into semantic HTML.
-
-Given Code:
+Convert this non-semantic structure into semantic HTML.
 
 <div class="header">
-    <h1>My Portfolio</h1>
+    <h1>Learn HTML</h1>
 </div>
 
 <div class="navigation">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
 </div>
 
-<div class="content">
-    <h2>About Me</h2>
-    <p>I am learning web development.</p>
+<div class="main-content">
+    <h2>Welcome</h2>
+    <p>Learn web development.</p>
 </div>
 
 <div class="footer">
@@ -107,19 +106,17 @@ Given Code:
 Solution:
 
 <header>
-    <h1>My Portfolio</h1>
+    <h1>Learn HTML</h1>
 </header>
 
 <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
 </nav>
 
 <main>
-    <section>
-        <h2>About Me</h2>
-        <p>I am learning web development.</p>
-    </section>
+    <h2>Welcome</h2>
+    <p>Learn web development.</p>
 </main>
 
 <footer>
@@ -128,7 +125,7 @@ Solution:
 
 Explanation:
 
-Semantic elements describe the purpose of content. Use <div> only when a generic container is needed.
+Use semantic elements when they accurately describe the purpose of the content. Use <div> when a generic container is needed.
 
 Problem 03 — Create a Website Header
 
@@ -147,7 +144,7 @@ Solution:
 <header>
     <h1>Learn With Sakib</h1>
 
-    <p>Learn HTML, CSS and JavaScript.</p>
+    <p>Learn Web Development Step by Step.</p>
 
     <nav aria-label="Main navigation">
         <a href="#home">Home</a>
@@ -156,3 +153,35 @@ Solution:
         <a href="#contact">Contact</a>
     </nav>
 </header>
+
+Explanation:
+
+The <header> element represents introductory content. The <nav> element identifies a major navigation area.
+
+Problem 04 — Create a Navigation Section
+
+Task:
+
+Create a navigation menu with five links:
+
+Home
+
+About
+
+Services
+
+Blog
+
+Contact
+
+Solution:
+
+<nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+Explanation:
