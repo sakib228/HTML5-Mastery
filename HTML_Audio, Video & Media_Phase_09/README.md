@@ -14,7 +14,8 @@
 
 ## 📖 About This Phase
 
-Welcome to **Phase 09 — Audio, Video & Media** of **HTML5 Mastery**.  
+Welcome to **Phase 09 — Audio, Video & Media** of **HTML5 Mastery**.
+
 In this phase, we will explore how to integrate audio, video, subtitles, captions, YouTube videos, and external media resources into modern webpages using HTML5.
 
 HTML5 provides powerful native multimedia elements that allow developers to display media content directly in browsers without depending on traditional external plugins.
@@ -22,6 +23,7 @@ HTML5 provides powerful native multimedia elements that allow developers to disp
 ### 🎯 Learning Goals
 
 By completing this phase, you will learn how to:
+
 - Embed audio and video into webpages.
 - Control media playback using HTML attributes.
 - Provide multiple media sources for cross-browser compatibility.
@@ -33,51 +35,55 @@ By completing this phase, you will learn how to:
 
 ---
 
-## 📚 Table of Contents
+# 📚 Table of Contents
 
 ### 01. Audio Elements
+
 Learn how to add and control audio content in HTML5.
 
 | No. | Topic | Note |
-| :--- | :--- | :--- |
-| 01 | Audio Element | 📄 [Read Note](./01_Audio_Element.md) |
-| 02 | Audio Attributes | 📄 [Read Note](./02_Audio_Attributes.md) |
+|:---:|---|---|
+| 01 | Audio Element | [📄 Read Note](./01-Audio-Element.md) |
+| 02 | Audio Attributes | [📄 Read Note](./02-Audio-Attributes.md) |
 
 ### 02. Video Elements
+
 Learn how to embed videos and control video playback.
 
 | No. | Topic | Note |
-| :--- | :--- | :--- |
-| 03 | Video Element | 📄 [Read Note](./03_Video_Element.md) |
-| 04 | Video Attributes | 📄 [Read Note](./04_Video_Attributes.md) |
+|:---:|---|---|
+| 03 | Video Element | [📄 Read Note](./03-Video-Element.md) |
+| 04 | Video Attributes | [📄 Read Note](./04-Video-Attributes.md) |
 
 ### 03. Media Sources & Captions
+
 Learn how to provide alternative media files and add subtitles or captions.
 
 | No. | Topic | Note |
-| :--- | :--- | :--- |
-| 05 | Source Element | 📄 [Read Note](./05_Source_Element.md) |
-| 06 | Track Element | 📄 [Read Note](./06_Track_Element.md) |
-| 07 | Subtitles and Captions | 📄 [Read Note](./07_Subtitles_and_Captions.md) |
+|:---:|---|---|
+| 05 | Source Element | [📄 Read Note](./05-Source-Element.md) |
+| 06 | Track Element | [📄 Read Note](./06-Track-Element.md) |
+| 07 | Subtitles and Captions | [📄 Read Note](./07-Subtitles-and-Captions.md) |
 
 ### 04. External Media & Embedding
+
 Learn how to embed YouTube videos, external webpages, and other resources.
 
 | No. | Topic | Note |
-| :--- | :--- | :--- |
-| 08 | Embedding YouTube | 📄 [Read Note](./08_Embedding_YouTube.md) |
-| 09 | Iframe Element | 📄 [Read Note](./09_Iframe_Element.md) |
-| 10 | Embed Element | 📄 [Read Note](./10_Embed_Element.md) |
-| 11 | Object Element | 📄 [Read Note](./11_Object_Element.md) |
+|:---:|---|---|
+| 08 | Embedding YouTube | [📄 Read Note](./08-Embedding-YouTube.md) |
+| 09 | Iframe Element | [📄 Read Note](./09-Iframe-Element.md) |
+| 10 | Embed Element | [📄 Read Note](./10-Embed-Element.md) |
+| 11 | Object Element | [📄 Read Note](./11-Object-Element.md) |
 
 ---
 
 ## 🧩 HTML5 Media Elements
 
-HTML provides several built-in elements for working with multimedia content:
+HTML provides several built-in elements for working with multimedia content.
 
 | Element | Description | Main Purpose |
-| :--- | :--- | :--- |
+|:---:|---|---|
 | `<audio>` | Audio content | Play sound and music |
 | `<video>` | Video content | Display videos |
 | `<source>` | Alternative media source | Provide multiple media formats |
@@ -90,10 +96,10 @@ HTML provides several built-in elements for working with multimedia content:
 
 ## ⚙️ Important Media Attributes
 
-Understanding media attributes is essential for controlling multimedia behavior:
+Understanding media attributes is essential for controlling multimedia behavior.
 
 | Attribute | Description |
-| :--- | :--- |
+|---|---|
 | `src` | Specifies the media file URL |
 | `controls` | Displays built-in media playback controls |
 | `autoplay` | Attempts automatic playback |
@@ -104,41 +110,45 @@ Understanding media attributes is essential for controlling multimedia behavior:
 | `width` | Sets the media width |
 | `height` | Sets the media height |
 | `type` | Specifies the media MIME type |
-| `kind` | Defines the type of text track (`subtitles`, `captions`, etc.) |
+| `kind` | Defines the type of text track |
 | `srclang` | Specifies the subtitle language code |
-| `label` | Provides a readable track name for the user |
+| `label` | Provides a readable track name |
 | `default` | Marks a track as enabled by default |
 
-> **💡 Important Notes:**
-> - `autoplay` with sound is restricted by modern browsers to improve user experience.
-> - Muted `autoplay` (`autoplay muted`) is generally permitted across browsers.
-> - `preload` is only a browser hint, not a strict loading instruction.
-> - The `poster` attribute works with `<video>`, not `<audio>`.
-> - Browser compatibility depends on the **media codec** inside the container, not just the file extension.
+### 💡 Important Notes
+
+- `autoplay` with sound is restricted by modern browsers to improve user experience.
+- Muted autoplay (`autoplay muted`) is generally more likely to work across browsers.
+- `preload` is only a browser hint, not a strict loading instruction.
+- The `poster` attribute works with `<video>`, not `<audio>`.
+- Browser compatibility depends on the **media codec** inside the container, not just the file extension.
 
 ---
 
 ## 🎧 Common Media Formats
 
 ### Audio Formats
+
 | Format | Description |
-| :--- | :--- |
+|---|---|
 | **MP3** | Widely used compressed audio format |
 | **WAV** | Common uncompressed audio format |
 | **OGG** | Open multimedia container |
 
 ### Video Formats
+
 | Format | Description |
-| :--- | :--- |
+|---|---|
 | **MP4** | Widely used video container |
 | **WebM** | Web-friendly multimedia container |
 | **Ogg** | Open multimedia container |
 
-> *Note: Actual playback support depends on the codecs inside the media container and browser compatibility.*
+> **Note:** Actual playback support depends on the codecs inside the media container and browser compatibility.
 
 ### Subtitle Format
+
 | Format | Description |
-| :--- | :--- |
+|---|---|
 | **WebVTT (`.vtt`)** | Standard format for HTML5 video subtitles and captions |
 
 ---
@@ -146,6 +156,7 @@ Understanding media attributes is essential for controlling multimedia behavior:
 ## 💻 Code Examples
 
 ### 01. Audio Player
+
 ```html
 <audio controls>
   <source src="music.mp3" type="audio/mpeg">
@@ -154,6 +165,7 @@ Understanding media attributes is essential for controlling multimedia behavior:
 ```
 
 ### 02. Video Player
+
 ```html
 <video controls width="640" poster="thumbnail.jpg">
   <source src="tutorial.mp4" type="video/mp4">
@@ -162,9 +174,12 @@ Understanding media attributes is essential for controlling multimedia behavior:
 ```
 
 ### 03. Video with Subtitles
+
 ```html
 <video controls width="640">
+
   <source src="lesson.mp4" type="video/mp4">
+
   <track
     src="english.vtt"
     kind="subtitles"
@@ -172,13 +187,15 @@ Understanding media attributes is essential for controlling multimedia behavior:
     label="English"
     default
   >
+
 </video>
 ```
 
 ### 04. YouTube Video
+
 ```html
 <iframe
-  src="[https://www.youtube.com/embed/VIDEO_ID](https://www.youtube.com/embed/VIDEO_ID)"
+  src="https://www.youtube.com/embed/VIDEO_ID"
   title="HTML Tutorial"
   width="560"
   height="315"
@@ -190,7 +207,7 @@ Understanding media attributes is essential for controlling multimedia behavior:
 
 ## 📁 Recommended Project Structure
 
-Organize your media files properly when building real-world projects:
+Organize your media files properly when building real-world projects.
 
 ```text
 media-project/
@@ -221,54 +238,76 @@ media-project/
 
 ---
 
-## 🚀 Practice Projects
+# 🚀 Practice Projects
 
-Theory is important, but practical implementation makes your HTML skills stronger. Complete these projects after studying all 11 topics.
+Theory is important, but practical implementation makes your HTML skills stronger.
+
+Complete these projects after studying all 11 topics.
 
 ### 🟢 Project 01 — Music Player Layout
-- **Level:** Beginner
-- **Requirements:**
-  - Create a music player interface.
-  - Add an album cover.
-  - Display song title and artist name.
-  - Add an audio player using the `controls` attribute.
-  - Add multiple songs.
-- **Goal:** Understand audio embedding and audio attributes.
+
+**Level:** Beginner
+
+**Requirements:**
+
+- Create a music player interface.
+- Add an album cover.
+- Display song title and artist name.
+- Add an audio player using the `controls` attribute.
+- Add multiple songs.
+
+**Goal:** Understand audio embedding and audio attributes.
 
 ### 🟡 Project 02 — Video Tutorial Page
-- **Level:** Intermediate
-- **Requirements:**
-  - Create a video tutorial webpage.
-  - Embed a video using `<video>` with a `poster` image.
-  - Use multiple video sources (`<source>`).
-  - Add English and Bangla subtitles (`<track>`).
-  - Make the video responsive.
-- **Goal:** Understand video, source, track, and subtitle elements.
+
+**Level:** Intermediate
+
+**Requirements:**
+
+- Create a video tutorial webpage.
+- Embed a video using `<video>` with a `poster` image.
+- Use multiple video sources (`<source>`).
+- Add English and Bangla subtitles (`<track>`).
+- Make the video responsive.
+
+**Goal:** Understand video, source, track, and subtitle elements.
 
 ### 🔵 Project 03 — YouTube Video Gallery
-- **Level:** Intermediate
-- **Requirements:**
-  - Create a YouTube video gallery.
-  - Embed multiple videos using `<iframe>`.
-  - Display video titles and descriptions.
-  - Use responsive layouts and descriptive `title` attributes on iframes.
-- **Goal:** Understand `<iframe>` and external video embedding.
+
+**Level:** Intermediate
+
+**Requirements:**
+
+- Create a YouTube video gallery.
+- Embed multiple videos using `<iframe>`.
+- Display video titles and descriptions.
+- Use responsive layouts.
+- Add descriptive `title` attributes on iframes.
+
+**Goal:** Understand `<iframe>` and external video embedding.
 
 ### 🔴 Project 04 — Educational Media Website
-- **Level:** Intermediate
-- **Requirements:**
-  - Build a complete educational media webpage with header and navigation.
-  - Include a course introduction, audio lesson section, video tutorial section, and YouTube video gallery.
-  - Integrate subtitles and captions.
-  - Embed or link PDF course notes.
-  - Ensure a responsive layout and a clean footer section.
-- **Goal:** Combine all Phase 09 concepts into one practical project.
+
+**Level:** Intermediate
+
+**Requirements:**
+
+- Build a complete educational media webpage with header and navigation.
+- Include a course introduction.
+- Create an audio lesson section.
+- Create a video tutorial section.
+- Add a YouTube video gallery.
+- Integrate subtitles and captions.
+- Embed or link PDF course notes.
+- Ensure a responsive layout and a clean footer section.
+
+**Goal:** Combine all Phase 09 concepts into one practical project.
 
 ---
 
 ## 🧠 Interview Preparation
 
-Practice answering these questions without looking at your notes:
+Practice answering these questions without looking at your notes.
 
 1. What is HTML5 multimedia?
 2. What is the purpose of the `<audio>` element?
@@ -298,7 +337,7 @@ Practice answering these questions without looking at your notes:
 - Providing unsupported media formats or codecs.
 - Expecting `autoplay` with sound to work automatically.
 - Forgetting subtitles or captions for accessibility.
-- Using an invalid WebVTT (`.vtt`) file structure (e.g., missing `WEBVTT` at the top).
+- Using an invalid WebVTT (`.vtt`) file structure.
 - Using a standard YouTube `watch?v=` URL instead of an `/embed/` URL inside an `<iframe>`.
 - Forgetting the `title` attribute on `<iframe>` elements.
 - Not making embedded videos responsive across screen sizes.
@@ -309,11 +348,14 @@ Practice answering these questions without looking at your notes:
 
 ## ♿ Accessibility & Best Practices
 
-- Provide **captions** for prerecorded videos (including sound effects and speaker cues).
+Follow these practices when creating multimedia websites.
+
+- Provide **captions** for prerecorded videos, including relevant sound effects and speaker cues.
 - Provide **subtitles** for multilingual audiences.
-- Always include descriptive `title` attributes on `<iframe>` elements for screen readers.
-- Give users full access to media controls; avoid unexpected audio playback.
-- Provide alternative download links for important embedded documents (such as PDFs).
+- Always include descriptive `title` attributes on `<iframe>` elements.
+- Give users full access to media controls.
+- Avoid unexpected audio playback.
+- Provide alternative download links for important embedded documents, such as PDFs.
 - Use `loading="lazy"` for off-screen iframes to improve initial page load speed.
 - Compress and optimize media files to reduce bandwidth usage.
 - Make media containers responsive.
@@ -322,34 +364,39 @@ Practice answering these questions without looking at your notes:
 
 ## ✅ Phase 09 — Completion Checklist
 
-Track your learning progress:
+Track your learning progress.
 
-### Audio
+### 🎧 Audio
+
 - [ ] Understand the `<audio>` element.
 - [ ] Learn audio attributes.
 - [ ] Build a Music Player Layout.
 
-### Video
+### 🎬 Video
+
 - [ ] Understand the `<video>` element.
 - [ ] Learn video attributes.
 - [ ] Understand the `poster` attribute.
 - [ ] Build a Video Tutorial Page.
 
-### Media Sources & Captions
+### 📂 Media Sources & Captions
+
 - [ ] Understand the `<source>` element.
 - [ ] Understand the `<track>` element.
 - [ ] Learn the difference between subtitles and captions.
 - [ ] Create a valid WebVTT (`.vtt`) file.
 - [ ] Add English and Bangla subtitles.
 
-### External Media
+### 🌐 External Media
+
 - [ ] Learn YouTube embedding.
 - [ ] Understand the `<iframe>` element.
 - [ ] Learn the `<embed>` element.
 - [ ] Learn the `<object>` element.
 - [ ] Build a YouTube Video Gallery.
 
-### Final Practice
+### 🛠️ Final Practice
+
 - [ ] Complete the Music Player Layout.
 - [ ] Complete the Video Tutorial Page.
 - [ ] Complete the YouTube Video Gallery.
@@ -361,6 +408,7 @@ Track your learning progress:
 ## 🏆 Final Learning Outcome
 
 After completing **Phase 09**, you should be able to:
+
 - Integrate audio and video cleanly into HTML5 webpages.
 - Control multimedia playback behavior with standard attributes.
 - Provide multiple media formats for cross-browser compatibility.
