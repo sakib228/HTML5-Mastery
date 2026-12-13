@@ -1,10 +1,6 @@
-<h1 align="center">🚀 Phase 10 — HTML5 APIs & Advanced Elements</h1>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Phase-10-blue?style=for-the-badge" alt="Phase 10">
-  <img src="https://img.shields.io/badge/Level-Intermediate%20to%20Advanced-purple?style=for-the-badge" alt="Level">
-</p>
-<p align="center">
+<h1 align="left">🚀 Phase 10 — HTML5 APIs & Advanced Elements</h1>
+
+<p align="left">
   <b>Explore Advanced HTML Elements, Browser Features & Web APIs</b>
 </p>
 
