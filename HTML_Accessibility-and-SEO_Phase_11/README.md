@@ -6,50 +6,44 @@
   <img src="https://img.shields.io/badge/Level-Advanced-purple?style=for-the-badge" alt="Advanced">
 </p>
 
-<p align="center">
-  <b>Build Accessible, Search-Engine-Friendly & Professional Websites</b>
-</p>
+<p align="center"><b>Build Inclusive, Accessible & Search-Friendly Websites with HTML5</b></p>
 
 ---
 
 ## 📖 About This Phase
 
-Welcome to **Phase 11 — Accessibility & SEO** of **HTML5 Mastery**.
+Welcome to **Phase 11 — Accessibility & SEO** of HTML5 Mastery.
 
-In this phase, you will learn how to build websites that are accessible to everyone, including people who use screen readers, keyboards, and assistive technologies.
+Web accessibility means making websites usable for everyone, including people with visual, hearing, motor, or cognitive disabilities.
 
-You will also learn how to structure HTML documents properly so that search engines can better understand your website content.
+SEO (Search Engine Optimization) helps search engines understand webpage content and present relevant pages to users.
 
-Accessibility and SEO are two essential skills for professional web development. A good website should not only look attractive but also be usable, understandable, and discoverable.
+In this phase, you will learn how to write accessible HTML, create meaningful page structures, support keyboard navigation, use ARIA correctly, and optimize HTML for search engines.
 
 ### 🎯 Learning Goals
 
 By completing this phase, you will learn how to:
 
-- Understand web accessibility and why it matters.
-- Write semantic and accessible HTML.
-- Add meaningful alternative text to images.
-- Create descriptive and accessible links.
-- Build accessible HTML forms.
+- Understand Web Accessibility and its importance.
+- Apply the POUR principles.
+- Use semantic HTML correctly.
+- Write meaningful image alternative text.
+- Create accessible links and forms.
 - Maintain proper heading hierarchy.
 - Support keyboard navigation.
-- Understand ARIA roles and attributes.
-- Use HTML landmark elements correctly.
-- Create SEO-friendly HTML structures.
-- Write effective meta descriptions.
-- Add Open Graph metadata for social sharing.
+- Understand ARIA roles, states, and properties.
+- Use HTML landmark elements.
+- Write SEO-friendly HTML.
+- Create effective meta descriptions.
+- Add Open Graph metadata.
 - Validate HTML documents.
-- Follow accessibility and SEO best practices.
+- Perform a basic accessibility audit.
 
 ---
 
 # 📚 Table of Contents
 
-> Click any topic below to jump directly to its Markdown note.
-
 ## 01. Accessibility Fundamentals
-
-Learn the foundation of web accessibility and semantic HTML.
 
 | No. | Topic | Note |
 |:---:|---|---|
@@ -57,22 +51,18 @@ Learn the foundation of web accessibility and semantic HTML.
 | 02 | Semantic HTML Review | [📄 Read Note](./02-Semantic-HTML-Review.md) |
 | 03 | Alt Text | [📄 Read Note](./03-Alt-Text.md) |
 | 04 | Accessible Links | [📄 Read Note](./04-Accessible-Links.md) |
-
-## 02. Accessible Forms & Navigation
-
-Learn how to make forms, headings, and website navigation accessible.
-
-| No. | Topic | Note |
-|:---:|---|---|
 | 05 | Accessible Forms | [📄 Read Note](./05-Accessible-Forms.md) |
 | 06 | Heading Hierarchy | [📄 Read Note](./06-Heading-Hierarchy.md) |
 | 07 | Keyboard Navigation | [📄 Read Note](./07-Keyboard-Navigation.md) |
+
+## 02. ARIA & Page Structure
+
+| No. | Topic | Note |
+|:---:|---|---|
 | 08 | ARIA Introduction | [📄 Read Note](./08-ARIA-Introduction.md) |
 | 09 | Landmark Elements | [📄 Read Note](./09-Landmark-Elements.md) |
 
-## 03. Search Engine Optimization (SEO)
-
-Learn how to structure HTML content and metadata for search engines.
+## 03. Search Engine Optimization
 
 | No. | Topic | Note |
 |:---:|---|---|
@@ -80,9 +70,7 @@ Learn how to structure HTML content and metadata for search engines.
 | 11 | Meta Description | [📄 Read Note](./11-Meta-Description.md) |
 | 12 | Open Graph Metadata | [📄 Read Note](./12-Open-Graph-Metadata.md) |
 
-## 04. Validation & Professional Checklist
-
-Learn how to validate your HTML and review accessibility requirements.
+## 04. Validation & Final Review
 
 | No. | Topic | Note |
 |:---:|---|---|
@@ -91,181 +79,134 @@ Learn how to validate your HTML and review accessibility requirements.
 
 ---
 
-## ♿ What is Web Accessibility?
+# ♿ Web Accessibility — The POUR Principles
 
-Web accessibility means designing and developing websites so that people with different abilities can use them effectively.
+The four foundational accessibility principles are known as **POUR**.
 
-It includes people who:
+| Principle | Meaning | Example |
+|---|---|---|
+| Perceivable | Users can perceive the information | Add useful alt text to meaningful images |
+| Operable | Users can operate the interface | Make controls keyboard accessible |
+| Understandable | Content and behavior are clear | Provide clear form labels and instructions |
+| Robust | Content works with different technologies | Use valid semantic HTML |
 
-- Have visual impairments.
-- Have hearing impairments.
-- Have motor disabilities.
-- Have cognitive disabilities.
-- Use screen readers or other assistive technologies.
-- Navigate websites using only a keyboard.
+### Why Accessibility Matters
 
-### Four Principles of Accessibility (POUR)
-
-The Web Content Accessibility Guidelines (WCAG) describe four important principles.
-
-| Principle | Meaning |
-|---|---|
-| Perceivable | Users must be able to perceive the information. |
-| Operable | Users must be able to operate the interface. |
-| Understandable | Content and navigation must be understandable. |
-| Robust | Content should work with different browsers and assistive technologies. |
-
-**Remember:** Accessibility is not an optional decoration. It is an important part of professional web development.
+- Makes websites usable by more people.
+- Improves keyboard and screen-reader experiences.
+- Creates clearer website structures.
+- Improves usability across devices and situations.
+- Encourages better HTML development practices.
 
 ---
 
-## 🧩 Important Accessibility Concepts
+# 🧩 Important Accessibility Concepts
 
 | Concept | Description |
 |---|---|
-| Semantic HTML | Using HTML elements according to their meaning. |
-| Alt Text | Text alternative for meaningful images. |
-| Accessible Links | Links with meaningful and understandable text. |
-| Form Labels | Labels that identify form controls. |
-| Heading Hierarchy | Organizing content with logical headings. |
-| Keyboard Navigation | Allowing users to navigate without a mouse. |
-| ARIA | Attributes that communicate additional accessibility information. |
-| Landmarks | Semantic regions that help users navigate page sections. |
+| Semantic HTML | HTML elements that describe their purpose |
+| Alt Text | Text alternative for images |
+| Accessible Name | Name announced by assistive technology |
+| Keyboard Navigation | Operating a website without a mouse |
+| Focus Indicator | Visual indication of the currently focused element |
+| ARIA | Additional accessibility information for assistive technologies |
+| Landmark | A major webpage region such as main or navigation |
+| Screen Reader | Software that reads or interprets webpage content |
 
 ---
 
-## 🔍 Important SEO Concepts
+# 🔎 SEO Fundamentals
 
-Search Engine Optimization (SEO) helps search engines discover, understand, and present website content.
+SEO-friendly HTML helps search engines understand the content and structure of a webpage.
 
-| Concept | Description |
+### Important HTML SEO Elements
+
+| Element / Attribute | Purpose |
 |---|---|
-| Page Title | Descriptive title of a webpage. |
-| Meta Description | Short summary of the page content. |
-| Semantic HTML | Meaningful structure for webpage content. |
-| Heading Structure | Logical organization of page headings. |
-| Image Alt Text | Descriptive text for meaningful images. |
-| Internal Links | Links connecting pages within the same website. |
-| Open Graph | Metadata used to control social sharing previews. |
-| HTML Validation | Checking HTML for markup errors. |
+| `<title>` | Defines the page title |
+| `<meta name="description">` | Provides a page summary |
+| `<h1>` – `<h6>` | Organizes content headings |
+| `<a>` | Creates descriptive links |
+| `<img alt="">` | Provides image text alternatives |
+| `<main>` | Identifies the main page content |
+| Open Graph Metadata | Defines social sharing preview information |
 
-> **Important:** Good HTML structure supports SEO, but no single HTML tag guarantees higher search rankings.
+> **Important:** Good HTML structure supports SEO, but no single HTML element guarantees a higher search ranking.
 
 ---
 
-## 💻 Practical Code Examples
+# 💻 Practical Code Examples
 
-### 01. Semantic and Accessible HTML Structure
+## 01. Semantic HTML Structure
 
 ```html
-<!DOCTYPE html>
-<html lang="en">
+<header>
+  <h1>Learning Hub</h1>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accessible Website</title>
-</head>
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/courses.html">Courses</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+</header>
 
-<body>
+<main>
+  <article>
+    <h2>Learn HTML5</h2>
+    <p>Start learning HTML with practical examples.</p>
+  </article>
+</main>
 
-  <header>
-    <h1>My Learning Website</h1>
-
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#courses">Courses</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-
-    <section id="home">
-      <h2>Welcome to My Website</h2>
-      <p>Learn HTML and web development.</p>
-    </section>
-
-    <section id="courses">
-      <h2>Our Courses</h2>
-      <article>
-        <h3>HTML5 Mastery</h3>
-        <p>Learn HTML from beginner to advanced level.</p>
-      </article>
-    </section>
-
-  </main>
-
-  <footer id="contact">
-    <p>&copy; 2026 My Learning Website</p>
-  </footer>
-
-</body>
-</html>
+<footer>
+  <p>&copy; 2026 Learning Hub</p>
+</footer>
 ```
 
-### 02. Meaningful Image Alt Text
+## 02. Accessible Image
 
 ```html
 <img
-  src="html-course.jpg"
-  alt="HTML5 course lessons displayed on a laptop screen"
+  src="html-learning.jpg"
+  alt="Student practicing HTML on a laptop"
 >
 ```
 
-**Explanation:**
-
-- `src` specifies the image path.
-- `alt` provides a text alternative for the image.
-- Screen readers can communicate the alternative text to users.
-
-Decorative images should generally use an empty alt attribute:
+For a decorative image:
 
 ```html
-<img src="decoration.png" alt="">
+<img src="decoration.svg" alt="">
 ```
 
-### 03. Accessible Form
+## 03. Accessible Form
 
 ```html
-<form>
+<form action="/register" method="post">
 
-  <div>
-    <label for="username">Username:</label>
-    <input
-      type="text"
-      id="username"
-      name="username"
-      required
-    >
-  </div>
+  <label for="username">Username</label>
+  <input
+    type="text"
+    id="username"
+    name="username"
+    required
+  >
 
-  <div>
-    <label for="email">Email:</label>
-    <input
-      type="email"
-      id="email"
-      name="email"
-      required
-    >
-  </div>
+  <label for="email">Email Address</label>
+  <input
+    type="email"
+    id="email"
+    name="email"
+    required
+  >
 
-  <button type="submit">Submit</button>
+  <button type="submit">Register</button>
 
 </form>
 ```
 
-**Explanation:**
-
-- Every input has an associated label.
-- The `for` attribute matches the input's `id`.
-- `required` indicates that the field must be completed.
-
-### 04. SEO-Friendly Meta Tags
+## 04. SEO Meta Tags
 
 ```html
 <head>
-
   <meta charset="UTF-8">
 
   <meta
@@ -273,356 +214,222 @@ Decorative images should generally use an empty alt attribute:
     content="width=device-width, initial-scale=1.0"
   >
 
-  <title>HTML5 Mastery | Learn HTML Step by Step</title>
+  <title>HTML5 Learning Guide</title>
 
   <meta
     name="description"
-    content="Learn HTML5 from beginner to advanced level with practical examples and projects."
+    content="Learn HTML5 with beginner-friendly explanations and practical examples."
   >
-
 </head>
 ```
 
-### 05. Open Graph Metadata
+## 05. Open Graph Metadata
 
 ```html
 <head>
+  <meta property="og:title" content="HTML5 Learning Guide">
 
-  <meta property="og:title" content="HTML5 Mastery">
+  <meta property="og:type" content="website">
 
   <meta
-    property="og:description"
-    content="Learn HTML5 with practical notes, examples, and projects."
+    property="og:url"
+    content="https://example.com/html-guide"
   >
 
   <meta
     property="og:image"
-    content="https://example.com/images/html-course.jpg"
+    content="https://example.com/images/html-guide.jpg"
   >
 
   <meta
-    property="og:url"
-    content="https://example.com/html-mastery"
+    property="og:description"
+    content="Explore HTML5 concepts with practical examples."
   >
-
-  <meta property="og:type" content="website">
-
 </head>
 ```
 
-**Explanation:**
-
-Open Graph metadata helps platforms generate a preview when someone shares a webpage.
-
 ---
 
-## 🛠️ Important Tools & Resources
-
-Use these tools to learn, validate, and test your HTML.
+# 🛠️ Recommended Tools & Resources
 
 | Tool / Resource | Purpose |
 |---|---|
-| [MDN Accessibility Guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility) | Learn web accessibility fundamentals. |
-| [W3C WAI](https://www.w3.org/WAI/) | Official accessibility resources and guidelines. |
-| [WCAG Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/) | Understand accessibility standards. |
-| [W3C HTML Validator](https://validator.w3.org/) | Validate HTML markup. |
-| [Google Search Central](https://developers.google.com/search/docs) | Learn SEO best practices. |
-| [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) | Audit accessibility, SEO, performance, and more. |
-
-### 📌 Recommended Learning Guide
-
-**MDN — HTML: A good basis for accessibility**
-
-[Read the MDN Guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML)
-
-This guide explains how semantic HTML provides a strong foundation for accessible websites.
+| [MDN Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility) | Accessibility learning |
+| [HTML: A Good Basis for Accessibility](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML) | Semantic HTML and accessibility |
+| [W3C WAI](https://www.w3.org/WAI/) | Accessibility standards and guidance |
+| [WCAG Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/) | Accessibility guidelines |
+| [W3C Nu HTML Checker](https://validator.w3.org/nu/) | HTML validation |
+| [Google Search Central](https://developers.google.com/search/docs) | SEO documentation |
+| [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) | Website quality audits |
 
 ---
 
 # 🚀 Practice Projects
 
-Complete these projects to apply the concepts you learn in this phase.
+## 🟢 Project 01 — Accessible Blog Page
 
-### 🟢 Project 01 — Accessible Personal Portfolio
+**Level:** Beginner
 
-**Level:** Intermediate
+Requirements:
 
-**Requirements:**
+- Create a semantic webpage.
+- Use header, nav, main, article, and footer.
+- Maintain a logical heading hierarchy.
+- Add meaningful image alt text.
+- Use descriptive link text.
 
-- Create a personal portfolio webpage.
-- Use semantic HTML elements.
-- Add a logical heading hierarchy.
-- Provide meaningful alt text for profile and project images.
-- Create descriptive navigation links.
-- Make all interactive elements keyboard accessible.
-- Use proper page landmarks.
+**Goal:** Practice semantic HTML and basic accessibility.
 
-**Goal:** Build a structured and accessible portfolio.
-
-### 🟡 Project 02 — Accessible Registration Form
+## 🟡 Project 02 — Accessible Registration Form
 
 **Level:** Intermediate
 
-**Requirements:**
+Requirements:
 
-- Create a student registration form.
-- Add labels for every form control.
-- Use appropriate input types.
-- Add required field validation.
-- Group related fields using `<fieldset>` and `<legend>`.
-- Provide clear instructions and error messages.
-- Ensure keyboard accessibility.
+- Create a registration form.
+- Add labels to every input.
+- Use suitable input types.
+- Use required fields.
+- Add clear instructions.
+- Group related radio buttons using fieldset and legend.
+- Provide understandable error messages.
 
-**Goal:** Understand accessible form design.
+**Goal:** Build accessible forms.
 
-### 🔵 Project 03 — SEO-Friendly Blog Website
+## 🔵 Project 03 — SEO-Friendly Blog Website
 
 **Level:** Intermediate
 
-**Requirements:**
+Requirements:
 
 - Create a blog homepage.
-- Use semantic HTML structure.
-- Add descriptive page titles.
-- Write meaningful meta descriptions.
-- Use proper heading hierarchy.
-- Add descriptive image alt text.
-- Create meaningful internal links.
+- Add a unique page title.
+- Write a meta description.
+- Use semantic HTML.
+- Maintain proper heading hierarchy.
+- Add meaningful internal links.
 - Add Open Graph metadata.
 
-**Goal:** Build an SEO-friendly HTML website.
+**Goal:** Apply HTML SEO concepts.
 
-### 🔴 Project 04 — Accessible Educational Website
+## 🔴 Project 04 — Accessibility Audit
 
 **Level:** Advanced
 
-**Requirements:**
+Requirements:
 
-- Build a multi-section educational website.
-- Use semantic HTML landmarks.
-- Maintain proper heading hierarchy.
-- Add accessible navigation.
-- Create accessible forms.
-- Support keyboard-only navigation.
-- Use appropriate ARIA attributes where necessary.
-- Add SEO metadata and Open Graph tags.
-- Validate HTML using W3C Validator.
-- Test accessibility using Lighthouse and keyboard navigation.
+- Select one of your previous HTML projects.
+- Test the website using only a keyboard.
+- Check heading hierarchy.
+- Check image alt text.
+- Review form labels.
+- Inspect page landmarks.
+- Validate HTML.
+- Fix the issues you discover.
 
-**Goal:** Combine all Phase 11 concepts into a professional website.
+**Goal:** Improve an existing website using accessibility best practices.
 
 ---
 
-## 🧠 Interview Preparation
+# 🧠 Interview Preparation
 
-Practice answering these questions without looking at your notes.
-
-### Accessibility Questions
-
-1. What is web accessibility?
-2. Why is accessibility important in web development?
-3. What are the four principles of WCAG?
+1. What is Web Accessibility?
+2. What does a11y mean?
+3. What are the four POUR principles?
 4. What is semantic HTML?
-5. What is the purpose of the `alt` attribute?
-6. What is the difference between meaningful and decorative images?
-7. How do you create accessible links?
-8. Why should every form input have a label?
-9. What is heading hierarchy?
-10. Why is keyboard navigation important?
-11. What is ARIA?
-12. What is the difference between HTML semantics and ARIA?
-13. What are landmark elements?
-14. What is the purpose of `<main>`?
-15. How can you test website accessibility?
-
-### SEO Questions
-
+5. Why is the alt attribute important?
+6. What is the difference between informative and decorative images?
+7. What makes link text accessible?
+8. What is the difference between `<a>` and `<button>`?
+9. Why does every form control need a label?
+10. What is heading hierarchy?
+11. What is keyboard navigation?
+12. What is a keyboard trap?
+13. What does ARIA stand for?
+14. What is the first rule of ARIA?
+15. What are landmark elements?
 16. What is SEO?
-17. Why is semantic HTML important for SEO?
-18. What is a page title?
-19. What is a meta description?
-20. Does a meta description directly guarantee better rankings?
-21. What is Open Graph metadata?
-22. What is the purpose of `og:title`?
-23. What is the purpose of `og:image`?
-24. What is HTML validation?
-25. Which tools can be used to validate HTML and test SEO?
+17. What is a meta description?
+18. What is Open Graph metadata?
+19. What is HTML validation?
+20. Does valid HTML guarantee accessibility?
 
 ---
 
-## ⚠️ Common Mistakes to Avoid
+# ⚠️ Common Mistakes to Avoid
 
-- Using `<div>` for every section instead of meaningful semantic elements.
-- Forgetting meaningful alt text for informative images.
-- Writing unnecessary alt text for decorative images.
-- Using vague link text such as "Click here".
-- Creating form inputs without associated labels.
-- Skipping heading levels without a logical reason.
-- Removing visible keyboard focus indicators.
-- Making interactive elements inaccessible through a keyboard.
-- Using ARIA when native HTML elements already provide the required semantics.
-- Adding unnecessary or incorrect ARIA roles.
-- Using multiple confusing main content landmarks.
-- Writing duplicate or misleading page titles.
-- Writing irrelevant meta descriptions.
-- Treating Open Graph metadata as a guaranteed SEO ranking factor.
-- Ignoring HTML validation errors.
-- Assuming that passing an automated accessibility audit guarantees full accessibility.
-
----
-
-## ♿ Accessibility Best Practices
-
-Follow these practices when developing professional websites.
-
-- Use semantic HTML elements whenever possible.
-- Add meaningful alt text to informative images.
-- Use empty alt text for decorative images.
-- Provide descriptive link text.
-- Associate labels with all form controls.
-- Maintain a logical heading hierarchy.
-- Ensure all interactive elements are keyboard accessible.
-- Keep visible focus indicators.
-- Use sufficient color contrast.
-- Do not communicate important information through color alone.
-- Use ARIA only when native HTML semantics are insufficient.
-- Provide accessible names for interactive controls.
-- Test websites with a keyboard and screen reader.
-- Follow WCAG guidelines.
-- Validate HTML regularly.
-
----
-
-## 🔎 SEO Best Practices
-
-Follow these practices to create search-engine-friendly HTML pages.
-
-- Write a unique and descriptive `<title>` for each page.
-- Create useful and relevant meta descriptions.
-- Use meaningful heading structures.
-- Write helpful and original content.
-- Use semantic HTML elements.
-- Add descriptive alt text to meaningful images.
-- Create descriptive internal links.
-- Use appropriate Open Graph metadata.
-- Make webpages mobile-friendly.
-- Keep URLs understandable and descriptive.
-- Avoid keyword stuffing.
-- Ensure important content is accessible to search engines.
-- Validate HTML and fix markup errors.
-
-> **Remember:** SEO is broader than HTML. Website performance, content quality, mobile usability, links, and many other factors also matter.
-
----
-
-## 📁 Recommended Project Structure
-
-```text
-accessibility-seo-project/
-│
-├── index.html
-│
-├── pages/
-│   ├── about.html
-│   ├── courses.html
-│   └── contact.html
-│
-├── css/
-│   └── style.css
-│
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-└── README.md
-```
+- Using only `<div>` elements when semantic HTML is appropriate.
+- Forgetting alt text for meaningful images.
+- Writing meaningless link text such as "Click here".
+- Using placeholder text instead of a proper form label.
+- Choosing headings only for visual styling.
+- Removing keyboard focus indicators.
+- Creating custom interactive elements without keyboard support.
+- Using unnecessary ARIA attributes.
+- Hiding focusable elements with `aria-hidden="true"`.
+- Reusing identical meta descriptions across every page.
+- Writing misleading SEO titles and descriptions.
+- Assuming HTML validation guarantees accessibility.
 
 ---
 
 # ✅ Phase 11 — Completion Checklist
 
-Track your learning progress.
-
 ### ♿ Accessibility Fundamentals
 
-- [ ] Understand web accessibility.
-- [ ] Learn the four principles of WCAG.
-- [ ] Review semantic HTML.
-- [ ] Understand image alt text.
-- [ ] Create accessible links.
+- [ ] Understand Web Accessibility.
+- [ ] Learn the POUR principles.
+- [ ] Review Semantic HTML.
+- [ ] Understand Alt Text.
+- [ ] Create Accessible Links.
+- [ ] Build Accessible Forms.
+- [ ] Understand Heading Hierarchy.
+- [ ] Practice Keyboard Navigation.
 
-### 📝 Accessible Forms & Navigation
+### 🧩 ARIA & Page Structure
 
-- [ ] Build accessible forms.
-- [ ] Understand heading hierarchy.
-- [ ] Learn keyboard navigation.
-- [ ] Understand ARIA basics.
-- [ ] Learn HTML landmark elements.
+- [ ] Understand ARIA.
+- [ ] Learn ARIA roles, states, and properties.
+- [ ] Understand Landmark Elements.
+- [ ] Use semantic landmarks correctly.
 
-### 🔍 SEO Fundamentals
+### 🔎 SEO
 
-- [ ] Understand SEO-friendly HTML.
-- [ ] Learn how to write meta descriptions.
-- [ ] Understand Open Graph metadata.
-- [ ] Add SEO metadata to a webpage.
+- [ ] Understand SEO-Friendly HTML.
+- [ ] Write a unique Meta Description.
+- [ ] Add Open Graph Metadata.
+- [ ] Understand SEO best practices.
 
-### 🧪 Validation & Testing
+### 🛠️ Validation & Practice
 
-- [ ] Validate HTML using W3C Validator.
-- [ ] Test keyboard navigation.
-- [ ] Check heading hierarchy.
-- [ ] Review image alt text.
-- [ ] Test accessibility using Lighthouse.
-- [ ] Review the Accessibility Checklist.
-
-### 🚀 Final Practice
-
-- [ ] Complete the Accessible Personal Portfolio.
-- [ ] Complete the Accessible Registration Form.
-- [ ] Complete the SEO-Friendly Blog Website.
-- [ ] Complete the Accessible Educational Website.
+- [ ] Validate HTML documents.
+- [ ] Complete the Accessibility Checklist.
+- [ ] Build an Accessible Blog Page.
+- [ ] Build an Accessible Registration Form.
+- [ ] Create an SEO-Friendly Blog Website.
+- [ ] Audit an existing project.
 - [ ] Push all practice code to GitHub.
 
 ---
 
-## 🏆 Final Learning Outcome
+# 🏆 Final Learning Outcome
 
-After completing **Phase 11**, you should be able to:
+After completing Phase 11, you should be able to:
 
-- Build accessible HTML webpages.
-- Use semantic HTML effectively.
+- Build more inclusive and accessible webpages.
+- Write semantic and meaningful HTML.
 - Create accessible images, links, and forms.
-- Understand keyboard navigation and screen reader support.
-- Apply ARIA attributes when necessary.
-- Structure content using proper headings and landmarks.
-- Create SEO-friendly HTML documents.
+- Support keyboard navigation.
+- Understand and apply ARIA carefully.
+- Structure pages using landmark elements.
+- Write SEO-friendly HTML.
 - Add meta descriptions and Open Graph metadata.
-- Validate HTML markup.
-- Evaluate basic accessibility and SEO issues.
-- Build more professional and user-friendly websites.
+- Validate HTML documents.
+- Perform a basic accessibility review.
 
----
-
-## 🎓 Professional Developer Mindset
-
-A professional developer does not build websites only for users who browse with a mouse or see every visual element.
-
-A professional developer considers:
-
-- Accessibility
-- Usability
-- Search visibility
-- Semantic structure
-- Performance
-- Maintainability
-- User experience
-
-**Build for Everyone. Write Meaningful HTML. Create Better Web Experiences.**
-
----
+> **Keep Learning. Keep Practicing. Keep Building.**
 
 <p align="center">
-  <b>HTML5 Mastery — Phase 11 Completed 🎉</b>
-  <br>
-  <i>One Step Closer to Becoming a Professional Web Developer.</i>
+  <b>HTML5 Mastery — Phase 11 Completed 🎉</b><br>
+  <i>Build for Everyone. Make the Web Better.</i>
 </p>
