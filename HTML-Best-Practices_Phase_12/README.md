@@ -1,8 +1,30 @@
-\<h1 align="center">🏆 Phase 12 — HTML Best Practices\</h1>
+<h1 align="center">🏆 Phase 12 — HTML Best Practices</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Mastery">
+  <img src="https://img.shields.io/badge/Phase-12-blue?style=for-the-badge" alt="Phase 12">
+  <img src="https://img.shields.io/badge/Level-Professional-purple?style=for-the-badge" alt="Professional Level">
+</p>
+<p align="center">
+  <b>Write Clean, Valid, Accessible, Semantic & High-Performance HTML</b>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5 Mastery">   \<img src="[https://img.shields.io/badge/Phase-12-blue?style=for-the-badge](https://img.shields.io/badge/Phase-12-blue?style=for-the-badge)" alt="Phase 12">   \<img src="[https://img.shields.io/badge/Level-Professional-purple?style=for-the-badge](https://img.shields.io/badge/Level-Professional-purple?style=for-the-badge)" alt="Professional Level"> \</p>
+---
 
-\<p align="center">   \<b>Write Clean, Valid, Accessible, Semantic & High-Performance HTML\</b> \</p>
+## 📚 Table of Contents
+
+- [📖 About This Phase](#-about-this-phase)
+- [🎯 Learning Goals](#-learning-goals)
+- [🗂️ Topic Overview](#️-topic-overview)
+- [🧠 Core Concepts](#-core-concepts)
+- [💻 Professional HTML Example](#-professional-html-example)
+- [⚡ Professional HTML Best Practices](#-professional-html-best-practices)
+- [🛠️ Recommended Tools](#️-recommended-tools)
+- [🚀 Practice Projects](#-practice-projects)
+- [🎤 Interview Preparation](#-interview-preparation)
+- [⚠️ Common Mistakes to Avoid](#️-common-mistakes-to-avoid)
+- [📁 Recommended Project Structure](#-recommended-project-structure)
+- [✅ Phase 12 — Completion Checklist](#-phase-12--completion-checklist)
+- [🏆 Final Learning Outcome](#-final-learning-outcome)
 
 ---
 
@@ -14,10 +36,11 @@ Learning HTML tags and attributes is only the beginning. A professional develope
 
 In this phase, you will learn how to improve your HTML code quality and follow professional development standards.
 
-### 🎯 Learning Goals
+---
+
+## 🎯 Learning Goals
 
 By completing this phase, you will understand how to:
-
 - Write clean, readable, and maintainable HTML.
 - Follow consistent indentation and formatting.
 - Use correct HTML nesting and document structure.
@@ -33,62 +56,58 @@ By completing this phase, you will understand how to:
 
 ---
 
-# 📚 Table of Contents
+## 🗂️ Topic Overview
 
-## 01. Clean Code & HTML Structure
-
+### 1. Clean Code & HTML Structure
 Learn how to write readable and maintainable HTML.
 
-| No. | Topic              | Note                                       |
-| :-: | ------------------ | ------------------------------------------ |
-|  01 | Clean HTML Code    | [📄 Read Note](./01-Clean-HTML-Code.md)    |
-|  02 | Proper Nesting     | [📄 Read Note](./02-Proper-Nesting.md)     |
-|  03 | Valid HTML         | [📄 Read Note](./03-Valid-HTML.md)         |
-|  04 | Semantic Structure | [📄 Read Note](./04-Semantic-Structure.md) |
+| No. | Topic | Note |
+| :---: | :--- | :---: |
+| `01` | Clean HTML Code | 📄 Read Note |
+| `02` | Proper Nesting | 📄 Read Note |
+| `03` | Valid HTML | 📄 Read Note |
+| `04` | Semantic Structure | 📄 Read Note |
 
-## 02. Performance Optimization
-
+### 2. Performance Optimization
 Learn how to make webpages load efficiently.
 
-| No. | Topic            | Note                                     |
-| :-: | ---------------- | ---------------------------------------- |
-|  05 | HTML Performance | [📄 Read Note](./05-HTML-Performance.md) |
-|  06 | Lazy Loading     | [📄 Read Note](./06-Lazy-Loading.md)     |
+| No. | Topic | Note |
+| :---: | :--- | :---: |
+| `05` | HTML Performance | 📄 Read Note |
+| `06` | Lazy Loading | 📄 Read Note |
 
-## 03. SEO & Accessibility
-
+### 3. SEO & Accessibility
 Learn how to make webpages understandable for search engines and usable for everyone.
 
-| No. | Topic                        | Note                                                 |
-| :-: | ---------------------------- | ---------------------------------------------------- |
-|  07 | SEO Best Practices           | [📄 Read Note](./07-SEO-Best-Practices.md)           |
-|  08 | Accessibility Best Practices | [📄 Read Note](./08-Accessibility-Best-Practices.md) |
+| No. | Topic | Note |
+| :---: | :--- | :---: |
+| `07` | SEO Best Practices | 📄 Read Note |
+| `08` | Accessibility Best Practices | 📄 Read Note |
 
-## 04. Professional Review & Revision
-
+### 4. Professional Review & Revision
 Identify mistakes, prepare for interviews, and review your HTML knowledge.
 
-| No. | Topic                    | Note                                             |
-| :-: | ------------------------ | ------------------------------------------------ |
-|  09 | HTML Common Mistakes     | [📄 Read Note](./09-HTML-Common-Mistakes.md)     |
-|  10 | HTML Interview Questions | [📄 Read Note](./10-HTML-Interview-Questions.md) |
-|  11 | HTML Revision Checklist  | [📄 Read Note](./11-HTML-Revision-Checklist.md)  |
+| No. | Topic | Note |
+| :---: | :--- | :---: |
+| `09` | HTML Common Mistakes | 📄 Read Note |
+| `10` | HTML Interview Questions | 📄 Read Note |
+| `11` | HTML Revision Checklist | 📄 Read Note |
 
 ---
 
 ## 🧠 Core Concepts
 
-| Concept        | What You Will Learn                                                   |
-| -------------- | --------------------------------------------------------------------- |
-| Clean Code     | Readable formatting, indentation, naming, and organization            |
-| Proper Nesting | Correct parent-child relationships between HTML elements              |
-| Valid HTML     | Standards-compliant markup and HTML validation                        |
-| Semantic HTML  | Meaningful elements such as `header`, `main`, `article`, and `footer` |
-| Performance    | Efficient loading, optimized assets, and resource hints               |
-| Lazy Loading   | Deferring off-screen image and iframe loading                         |
-| SEO            | Titles, metadata, headings, links, and crawlable content              |
-| Accessibility  | Keyboard access, labels, alt text, landmarks, and semantics           |
-| Code Review    | Finding errors and improving HTML quality                             |
+| Concept | What You Will Learn |
+| :--- | :--- |
+| **Clean Code** | Readable formatting, indentation, naming, and organization |
+| **Proper Nesting** | Correct parent-child relationships between HTML elements |
+| **Valid HTML** | Standards-compliant markup and HTML validation |
+| **Semantic HTML** | Meaningful elements such as `header`, `main`, `article`, and `footer` |
+| **Performance** | Efficient loading, optimized assets, and resource hints |
+| **Lazy Loading** | Deferring off-screen image and iframe loading |
+| **SEO** | Titles, metadata, headings, links, and crawlable content |
+| **Accessibility** | Keyboard access, labels, alt text, landmarks, and semantics |
+| **Code Review** | Finding errors and improving HTML quality |
 
 ---
 
@@ -144,7 +163,6 @@ A clean and semantic HTML document should have a clear structure.
 ```
 
 ### Why Is This Structure Good?
-
 - `<!DOCTYPE html>` declares an HTML5 document.
 - `lang="en"` identifies the document language.
 - Metadata is placed inside `<head>`.
@@ -160,18 +178,18 @@ A clean and semantic HTML document should have a clear structure.
 
 ## ⚡ Professional HTML Best Practices
 
-| Best Practice   | Recommended Approach                                |
-| --------------- | --------------------------------------------------- |
-| Formatting      | Use consistent indentation                          |
-| Nesting         | Close elements in the correct order                 |
-| Semantics       | Choose elements based on meaning                    |
-| Accessibility   | Provide labels, alt text, and keyboard support      |
-| Images          | Use appropriate dimensions and optimized formats    |
-| Loading         | Lazy-load suitable off-screen images and embeds     |
-| Metadata        | Use a descriptive title and useful meta description |
-| Validation      | Check markup with an HTML validator                 |
-| Deprecated Tags | Prefer modern HTML elements and CSS                 |
-| Maintainability | Keep the document structure organized               |
+| Best Practice | Recommended Approach |
+| :--- | :--- |
+| **Formatting** | Use consistent indentation |
+| **Nesting** | Close elements in the correct order |
+| **Semantics** | Choose elements based on meaning |
+| **Accessibility** | Provide labels, alt text, and keyboard support |
+| **Images** | Use appropriate dimensions and optimized formats |
+| **Loading** | Lazy-load suitable off-screen images and embeds |
+| **Metadata** | Use a descriptive title and useful meta description |
+| **Validation** | Check markup with an HTML validator |
+| **Deprecated Tags** | Prefer modern HTML elements and CSS |
+| **Maintainability** | Keep the document structure organized |
 
 ---
 
@@ -179,93 +197,80 @@ A clean and semantic HTML document should have a clear structure.
 
 Use these tools to inspect and improve your HTML code.
 
-| Tool                  | Purpose                                         | Resource                                                                                               |
-| --------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| MDN HTML Reference    | Official learning reference for HTML elements   | [Open MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)                       |
-| W3C Nu Validator      | Validate HTML markup                            | [Open Validator](https://validator.w3.org/nu/)                                                         |
-| Lighthouse            | Audit performance, accessibility, SEO, and more | [Open Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/)                              |
-| WAI                   | Learn web accessibility                         | [Open WAI](https://www.w3.org/WAI/)                                                                    |
-| Google Search Central | Learn SEO fundamentals                          | [Open Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) |
-| PageSpeed Insights    | Analyze page performance                        | [Open PageSpeed Insights](https://pagespeed.web.dev/)                                                  |
+| Tool | Purpose | Resource |
+| :--- | :--- | :---: |
+| **MDN HTML Reference** | Official learning reference for HTML elements | Open MDN |
+| **W3C Nu Validator** | Validate HTML markup | Open Validator |
+| **Lighthouse** | Audit performance, accessibility, SEO, and more | Open Lighthouse |
+| **WAI** | Learn web accessibility | Open WAI |
+| **Google Search Central** | Learn SEO fundamentals | Open Google Search Central |
+| **PageSpeed Insights** | Analyze page performance | Open PageSpeed Insights |
 
 > **Reference Rule:** Use the MDN HTML Elements Reference as your primary reference when learning the purpose, attributes, and behavior of HTML elements.
 
 ---
 
-# 🚀 Practice Projects
+## 🚀 Practice Projects
 
 Complete these projects to apply professional HTML practices.
 
 ### 🟢 Project 01 — Clean Portfolio Page
+**Level:** Beginner  
+**Requirements:**
+- [ ] Create a personal portfolio page.
+- [ ] Use consistent indentation.
+- [ ] Use semantic HTML elements.
+- [ ] Maintain correct nesting.
+- [ ] Add a meaningful page title and meta description.
+- [ ] Avoid unnecessary elements.
 
-**Level:** Beginner
-
-Requirements:
-
-- Create a personal portfolio page.
-- Use consistent indentation.
-- Use semantic HTML elements.
-- Maintain correct nesting.
-- Add a meaningful page title and meta description.
-- Avoid unnecessary elements.
-
-**Goal:** Practice clean and readable HTML.
+> **Goal:** Practice clean and readable HTML.
 
 ### 🟡 Project 02 — SEO-Friendly Blog Page
+**Level:** Intermediate  
+**Requirements:**
+- [ ] Create a blog article page.
+- [ ] Use a descriptive `<title>`.
+- [ ] Add a meaningful meta description.
+- [ ] Use a logical heading hierarchy.
+- [ ] Add descriptive image alt text.
+- [ ] Use semantic article structure.
+- [ ] Add meaningful internal links.
 
-**Level:** Intermediate
-
-Requirements:
-
-- Create a blog article page.
-- Use a descriptive `<title>`.
-- Add a meaningful meta description.
-- Use a logical heading hierarchy.
-- Add descriptive image alt text.
-- Use semantic article structure.
-- Add meaningful internal links.
-
-**Goal:** Practice semantic structure and SEO.
+> **Goal:** Practice semantic structure and SEO.
 
 ### 🔵 Project 03 — Accessible Website Page
+**Level:** Intermediate  
+**Requirements:**
+- [ ] Create a webpage with header, navigation, main content, and footer.
+- [ ] Add accessible navigation labels where needed.
+- [ ] Use meaningful link text.
+- [ ] Add labels to all form controls.
+- [ ] Ensure keyboard accessibility.
+- [ ] Provide visible focus indicators through CSS.
 
-**Level:** Intermediate
-
-Requirements:
-
-- Create a webpage with header, navigation, main content, and footer.
-- Add accessible navigation labels where needed.
-- Use meaningful link text.
-- Add labels to all form controls.
-- Ensure keyboard accessibility.
-- Provide visible focus indicators through CSS.
-
-**Goal:** Practice accessible HTML.
+> **Goal:** Practice accessible HTML.
 
 ### 🔴 Project 04 — Professional HTML Review
+**Level:** Advanced  
+**Requirements:**
+- [ ] Choose one of your previous HTML projects.
+- [ ] Review the complete HTML structure.
+- [ ] Fix invalid nesting.
+- [ ] Remove unnecessary markup.
+- [ ] Replace non-semantic elements where appropriate.
+- [ ] Optimize image loading.
+- [ ] Review SEO metadata.
+- [ ] Validate the final HTML.
+- [ ] Check accessibility and responsiveness.
 
-**Level:** Advanced
-
-Requirements:
-
-- Choose one of your previous HTML projects.
-- Review the complete HTML structure.
-- Fix invalid nesting.
-- Remove unnecessary markup.
-- Replace non-semantic elements where appropriate.
-- Optimize image loading.
-- Review SEO metadata.
-- Validate the final HTML.
-- Check accessibility and responsiveness.
-
-**Goal:** Apply professional HTML quality standards to an existing project.
+> **Goal:** Apply professional HTML quality standards to an existing project.
 
 ---
 
 ## 🎤 Interview Preparation
 
 Prepare answers to questions such as:
-
 1. What are HTML best practices?
 2. What makes HTML code clean and maintainable?
 3. Why is proper indentation important?
@@ -282,7 +287,7 @@ Prepare answers to questions such as:
 14. How can you validate an HTML document?
 15. What are common HTML mistakes?
 
-See the complete question set in [10-HTML-Interview-Questions.md](./10-HTML-Interview-Questions.md).
+> See the complete question set in `10-HTML-Interview-Questions.md`.
 
 ---
 
@@ -295,8 +300,8 @@ See the complete question set in [10-HTML-Interview-Questions.md](./10-HTML-Inte
 - Using deprecated HTML elements.
 - Repeating unnecessary markup.
 - Forgetting image alternative text.
-- Using vague link text such as "Click here".
-- Adding duplicate IDs.
+- Using vague link text such as `"Click here"`.
+- Adding duplicate `id`s.
 - Using multiple conflicting page titles or metadata.
 - Lazy-loading important above-the-fold images unnecessarily.
 - Ignoring HTML validation.
@@ -332,12 +337,11 @@ professional-html-project/
 
 ---
 
-# ✅ Phase 12 — Completion Checklist
+## ✅ Phase 12 — Completion Checklist
 
 Track your progress as you complete each topic.
 
 ### 🧹 Clean Code & Structure
-
 - [ ] Understand clean HTML code.
 - [ ] Practice consistent indentation.
 - [ ] Understand proper nesting.
@@ -347,7 +351,6 @@ Track your progress as you complete each topic.
 - [ ] Validate HTML documents.
 
 ### ⚡ Performance
-
 - [ ] Understand HTML performance.
 - [ ] Learn image optimization basics.
 - [ ] Understand lazy loading.
@@ -355,7 +358,6 @@ Track your progress as you complete each topic.
 - [ ] Understand resource loading hints.
 
 ### 🔎 SEO
-
 - [ ] Understand HTML SEO fundamentals.
 - [ ] Write descriptive page titles.
 - [ ] Add useful meta descriptions.
@@ -364,7 +366,6 @@ Track your progress as you complete each topic.
 - [ ] Use meaningful image alt text.
 
 ### ♿ Accessibility
-
 - [ ] Understand accessible HTML.
 - [ ] Use semantic elements correctly.
 - [ ] Add accessible form labels.
@@ -373,7 +374,6 @@ Track your progress as you complete each topic.
 - [ ] Understand landmarks and accessible names.
 
 ### 🎯 Professional Review
-
 - [ ] Identify common HTML mistakes.
 - [ ] Practice interview questions.
 - [ ] Complete the professional HTML review.
@@ -385,7 +385,6 @@ Track your progress as you complete each topic.
 ## 🏆 Final Learning Outcome
 
 After completing Phase 12, you should be able to:
-
 - Write clean, readable, and maintainable HTML.
 - Build valid and properly nested documents.
 - Choose semantic HTML elements appropriately.
@@ -399,8 +398,8 @@ After completing Phase 12, you should be able to:
 
 > **Remember:** Professional developers do not just write code that works. They write code that is clean, accessible, understandable, maintainable, and reliable.
 
-\<p align="center">
-&#x20; \<b>HTML5 Mastery — Phase 12 Completed 🎉\</b>
-&#x20; \<br>
-&#x20; \<i>Write Better HTML. Build Better Websites. Become a Better Developer.\</i>
-\</p>
+<p align="center">
+  <b>HTML5 Mastery — Phase 12 Completed 🎉</b>
+  <br>
+  <i>Write Better HTML. Build Better Websites. Become a Better Developer.</i>
+</p>
