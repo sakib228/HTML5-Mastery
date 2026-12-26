@@ -1,7 +1,16 @@
-# Phase 02 — Text Formatting & Content
+<h1 align="center">Phase 02 — Text Formatting & Content</h1>
 
-> **Level:** Beginner  
-> **Category:** HTML Text Elements
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-02-blue?style=for-the-badge" alt="Phase 02">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level : Beginner </b><br>
+<b> Category : HTML Fundamentals</b>
+</p>
 
 ## Overview
 
