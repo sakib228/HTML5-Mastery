@@ -1,3 +1,19 @@
+<h1 align="center">HTML MASTERY</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-00-blue?style=for-the-badge" alt="Phase 00">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+   <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level : Beginner & Intermediate </b><br>
+   <b>Goal : Understand semantic HTML elements and learn how to build meaningful, accessible, and well-structured webpages.</b>
+</p>
+
+
+
 # HTML Mastery
 ## Phase 00 — Introduction to HTML
 
