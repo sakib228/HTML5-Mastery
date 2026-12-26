@@ -46,7 +46,7 @@ Learn how to add and control audio content in HTML5.
 
 | No. | Topic | Note |
 |:---:|---|---|
-| 01 | Audio Element | [📄 Read Note](./01-Audio-Element.md) |
+| 01 | Audio Element | [📄 Read Note]([./01-Audio-Element.md](https://github.com/sakib228/HTML5-Mastery/blob/main/09-Phase-HTML-Audio%2C%20Video%20%26%20Media/01%20%E2%80%94%20Audio%20Element.md)) |
 | 02 | Audio Attributes | [📄 Read Note](./02-Audio-Attributes.md) |
 
 ### 02. Video Elements
