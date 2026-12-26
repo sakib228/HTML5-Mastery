@@ -1,10 +1,17 @@
-# Phase 07 — Forms & Input Elements
+<h1 align="center">Phase 07 — Forms & Input Elements</h1>
 
-> **Level:** Beginner to Advanced  
-> **Category:** HTML5 Mastery  
-> **Phase:** 07  
-> **Folder:** `07-Forms/`  
-> **Goal:** Learn how to collect user information, create different input fields, validate form data, and build accessible HTML forms.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-07-blue?style=for-the-badge" alt="Phase 07">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level : Beginner to Advanced</b><br>
+<b> Category : HTML Fundamentals</b><br>
+<b>goal : Learn how to collect user information, create different input fields, validate form data, and build accessible HTML forms.</b>   
+</p>
 
 ## 📚 Overview
 
