@@ -1,10 +1,17 @@
-# Phase 06 — Images & Graphics
+<h1 align="center">Phase 06 — Images & Graphics</h1>
 
-> **Level:** Beginner to Intermediate  
-> **Category:** HTML5 Mastery  
-> **Phase:** 06 
-> **Folder:** `05-Images-and-Graphics/`  
-> **Goal:** Learn how to add images, control their dimensions, create responsive images, use SVG graphics, and build image maps in HTML.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-06-blue?style=for-the-badge" alt="Phase 06">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level > Beginner </b><br>
+   <b> Category > HTML Fundamentals</b>
+   <b>Folder : `05-Images-and-Graphics/`</b>
+</p>
 
 ## 📚 Overview
 
