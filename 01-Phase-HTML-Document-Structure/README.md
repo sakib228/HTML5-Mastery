@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/Phase-09-blue?style=for-the-badge" alt="Phase 01">
+  <img src="https://img.shields.io/badge/Phase-01-blue?style=for-the-badge" alt="Phase 01">
   <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
 </p>
 
