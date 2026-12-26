@@ -1,8 +1,17 @@
-# Phase 03 — Links & Navigation
+<h1 align="center"> Phase 03 — Links & Navigation</h1>
 
-**Level:** Beginner  
-**Category:** HTML5 Mastery  
-**Phase:** 03
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-03-blue?style=for-the-badge" alt="Phase 03">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level : Beginner </b><br>
+<b> Category : HTML Fundamentals</b>
+</p>
+
 
 ## 📚 Overview
 
