@@ -1,8 +1,17 @@
-# Phase 08 — Semantic HTML5
+<h1 align="center">Phase 08 — Semantic HTML5</h1>
 
-- **Level:** Beginner to Intermediate
-- **Folder:** `08-Semantic-HTML/`
-- **Goal:** Understand semantic HTML elements and learn how to build meaningful, accessible, and well-structured webpages.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-08-blue?style=for-the-badge" alt="Phase 08">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level : Beginner & Intermediate </b><br>
+   <b>Category : HTML Fundamentals</b><br>
+   <b>Goal : Understand semantic HTML elements and learn how to build meaningful, accessible, and well-structured webpages.</b>
+</p>
 
 ---
 
