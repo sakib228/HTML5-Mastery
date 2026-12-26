@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <b>Learn to Build Multimedia-Rich Websites with HTML5</b>
-   <b> - **Level:** Beginner </b>
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> - **Level:** Beginner </b><br>
 <b>- **Category:** HTML Fundamentals</b>
 </p>
 
