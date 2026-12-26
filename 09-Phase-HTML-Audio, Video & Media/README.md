@@ -46,8 +46,8 @@ Learn how to add and control audio content in HTML5.
 
 | No. | Topic | Note |
 |:---:|---|---|
-| 01 | Audio Element | [📄 Read Note]([./01-Audio-Element.md](https://github.com/sakib228/HTML5-Mastery/blob/main/09-Phase-HTML-Audio%2C%20Video%20%26%20Media/01%20%E2%80%94%20Audio%20Element.md)) |
-| 02 | Audio Attributes | [📄 Read Note](./02-Audio-Attributes.md) |
+| 01 | Audio Element | [📄 Read Note](./01%20%E2%80%94%20Audio%20Element.md) |
+| 02 | Audio Attributes | [📄 Read Note](./02%20%E2%80%94%20Audio%20Attributes.md) |
 
 ### 02. Video Elements
 
@@ -55,18 +55,17 @@ Learn how to embed videos and control video playback.
 
 | No. | Topic | Note |
 |:---:|---|---|
-| 03 | Video Element | [📄 Read Note](./03-Video-Element.md) |
-| 04 | Video Attributes | [📄 Read Note](./04-Video-Attributes.md) |
-
+| 03 | Video Element | [📄 Read Note](./03%20%E2%80%94%20Video%20Element.md) |
+| 04 | Video Attributes | [📄 Read Note](./04%20%E2%80%94%20Video%20Attributes.md) |
 ### 03. Media Sources & Captions
 
 Learn how to provide alternative media files and add subtitles or captions.
 
 | No. | Topic | Note |
 |:---:|---|---|
-| 05 | Source Element | [📄 Read Note](./05-Source-Element.md) |
-| 06 | Track Element | [📄 Read Note](./06-Track-Element.md) |
-| 07 | Subtitles and Captions | [📄 Read Note](./07-Subtitles-and-Captions.md) |
+| 05 | Source Element | [📄 Read Note](./05%20%E2%80%94%20Source%20Element.md) |
+| 06 | Track Element | [📄 Read Note](./06%20%E2%80%94%20Track%20Element.md) |
+| 07 | Subtitles and Captions | [📄 Read Note](./07%20%E2%80%94%20Subtitles%20and%20Captions.md) |
 
 ### 04. External Media & Embedding
 
@@ -74,10 +73,10 @@ Learn how to embed YouTube videos, external webpages, and other resources.
 
 | No. | Topic | Note |
 |:---:|---|---|
-| 08 | Embedding YouTube | [📄 Read Note](./08-Embedding-YouTube.md) |
-| 09 | Iframe Element | [📄 Read Note](./09-Iframe-Element.md) |
-| 10 | Embed Element | [📄 Read Note](./10-Embed-Element.md) |
-| 11 | Object Element | [📄 Read Note](./11-Object-Element.md) |
+| 08 | Embedding YouTube | [📄 Read Note](./08%20%E2%80%94%20Embedding%20YouTube.md) |
+| 09 | Iframe Element | [📄 Read Note](./09%20%E2%80%94%20Iframe%20Element.md) |
+| 10 | Embed Element | [📄 Read Note](./10%20%E2%80%94%20Embed%20Element.md) |
+| 11 | Object Element | [📄 Read Note](./11%20%E2%80%94%20Object%20Element.md) |
 
 ---
 
