@@ -7,7 +7,10 @@
 </p>
 
 <p align="center">
-  <b>Learn to Build Multimedia-Rich Websites with HTML5</b>
+   <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
+   <b> Level : Beginner & Intermediate </b><br>
+   <b>Category : HTML Fundamentals</b><br>
+   <b>Goal : Understand semantic HTML elements and learn how to build meaningful, accessible, and well-structured webpages.</b>
 </p>
 
 ---
