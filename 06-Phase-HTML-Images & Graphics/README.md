@@ -10,7 +10,7 @@
   <b>Learn to Build Multimedia-Rich Websites with HTML5</b><br>
    <b> Level : Beginner </b><br>
    <b> Category : HTML Fundamentals</b> <br>
-   <b>Folder : 🕸️ Images-and-Graphics/`</b>
+   <b>Folder : 🕸️ Images-and-Graphics </b>
 </p>
 
 ## 📚 Overview
