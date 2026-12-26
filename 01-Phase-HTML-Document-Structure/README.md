@@ -1,7 +1,17 @@
-# Phase 01 — HTML Document Structure
+<h1 align="center">Phase 01 — HTML Document Structure</h1>
 
-- **Level:** Beginner
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-Mastery-orange?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Phase-09-blue?style=for-the-badge" alt="Phase 09">
+  <img src="https://img.shields.io/badge/Level-Intermediate-purple?style=for-the-badge" alt="Intermediate">
+</p>
+
+<p align="center">
+  <b>Learn to Build Multimedia-Rich Websites with HTML5</b>
+    - **Level:** Beginner
 - **Category:** HTML Fundamentals
+</p>
+
 
 ## Overview
 
